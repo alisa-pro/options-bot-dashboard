@@ -1,75 +1,19 @@
 {
   "account_size": 10000.0,
   "risk_pct": 1.0,
-  "scanned_at": 1797888022.6637318,
+  "scanned_at": 1797968290.3438807,
   "signals": [
-    {
-      "symbol": "ADI",
-      "verdict": "TRADE",
-      "direction": "bullish",
-      "conviction": "high",
-      "regime": "low-iv",
-      "structure": "long call / call debit spread",
-      "price": 395.44,
-      "ma50": 383.31,
-      "ma200": 366.18,
-      "iv_rank": 2.4,
-      "expected_move": 15.21,
-      "flow": "accumulation",
-      "max_loss": 100.0,
-      "position_note": "",
-      "reasons_for": [
-        "price > 50-day MA",
-        "price > 200-day MA",
-        "golden cross",
-        "flow: accumulation"
-      ],
-      "reasons_against": [
-        "OI not reported by provider (free tier) \u2014 verify manually"
-      ],
-      "deciding_reason": "high conviction bullish, low-iv regime \u2014 clean structure available",
-      "sector": "Information Technology",
-      "timestamp": "2026-12-21T21:13:51.985981"
-    },
-    {
-      "symbol": "TXN",
-      "verdict": "TRADE",
-      "direction": "bullish",
-      "conviction": "high",
-      "regime": "low-iv",
-      "structure": "long call / call debit spread",
-      "price": 276.48,
-      "ma50": 272.3,
-      "ma200": 254.27,
-      "iv_rank": 0.0,
-      "expected_move": 8.15,
-      "flow": "accumulation",
-      "max_loss": 100.0,
-      "position_note": "",
-      "reasons_for": [
-        "price > 50-day MA",
-        "price > 200-day MA",
-        "golden cross",
-        "flow: accumulation"
-      ],
-      "reasons_against": [
-        "OI not reported by provider (free tier) \u2014 verify manually"
-      ],
-      "deciding_reason": "high conviction bullish, low-iv regime \u2014 clean structure available",
-      "sector": "Information Technology",
-      "timestamp": "2026-12-21T21:13:54.770640"
-    },
     {
       "symbol": "MRNA",
       "verdict": "TRADE",
       "direction": "bullish",
       "conviction": "high",
-      "regime": "low-iv",
-      "structure": "long call / call debit spread",
-      "price": 218.01,
-      "ma50": 154.93,
-      "ma200": 77.4,
-      "iv_rank": 17.8,
+      "regime": "mid-iv",
+      "structure": "call debit or put credit spread",
+      "price": 226.89,
+      "ma50": 158.29,
+      "ma200": 78.38,
+      "iv_rank": 37.1,
       "expected_move": 12.51,
       "flow": "accumulation",
       "max_loss": 100.0,
@@ -83,22 +27,50 @@
       "reasons_against": [
         "OI not reported by provider (free tier) \u2014 verify manually"
       ],
-      "deciding_reason": "high conviction bullish, low-iv regime \u2014 clean structure available",
+      "deciding_reason": "high conviction bullish, mid-iv regime \u2014 clean structure available",
       "sector": "Health Care",
-      "timestamp": "2026-12-21T21:14:59.551507"
+      "timestamp": "2026-12-22T19:33:38.934370"
     },
     {
-      "symbol": "MCD",
+      "symbol": "TRV",
+      "verdict": "TRADE",
+      "direction": "bullish",
+      "conviction": "high",
+      "regime": "low-iv",
+      "structure": "long call / call debit spread",
+      "price": 385.45,
+      "ma50": 369.31,
+      "ma200": 324.59,
+      "iv_rank": 4.0,
+      "expected_move": 19.25,
+      "flow": "accumulation",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [
+        "price > 50-day MA",
+        "price > 200-day MA",
+        "golden cross",
+        "flow: accumulation"
+      ],
+      "reasons_against": [
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "high conviction bullish, low-iv regime \u2014 clean structure available",
+      "sector": "Financials",
+      "timestamp": "2026-12-22T19:33:58.503933"
+    },
+    {
+      "symbol": "T",
       "verdict": "TRADE",
       "direction": "bearish",
       "conviction": "high",
-      "regime": "high-iv",
-      "structure": "call credit spread",
-      "price": 242.97,
-      "ma50": 252.46,
-      "ma200": 285.95,
-      "iv_rank": 54.4,
-      "expected_move": 15.22,
+      "regime": "low-iv",
+      "structure": "long put / put debit spread",
+      "price": 23.2,
+      "ma50": 24.92,
+      "ma200": 25.1,
+      "iv_rank": 0.0,
+      "expected_move": 0.13,
       "flow": "distribution",
       "max_loss": 100.0,
       "position_note": "",
@@ -110,36 +82,9 @@
         "flow: distribution",
         "OI not reported by provider (free tier) \u2014 verify manually"
       ],
-      "deciding_reason": "high conviction bearish, high-iv regime \u2014 clean structure available",
-      "sector": "Consumer Discretionary",
-      "timestamp": "2026-12-21T21:15:51.469910"
-    },
-    {
-      "symbol": "LUMN",
-      "verdict": "TRADE",
-      "direction": "bearish",
-      "conviction": "high",
-      "regime": "mid-iv",
-      "structure": "put debit or call credit spread",
-      "price": 4.65,
-      "ma50": 6.08,
-      "ma200": 7.42,
-      "iv_rank": 46.9,
-      "expected_move": 0.35,
-      "flow": "distribution",
-      "max_loss": 100.0,
-      "position_note": "",
-      "reasons_for": [],
-      "reasons_against": [
-        "price < 50-day MA",
-        "price < 200-day MA",
-        "death cross",
-        "flow: distribution",
-        "OI not reported by provider (free tier) \u2014 verify manually"
-      ],
-      "deciding_reason": "high conviction bearish, mid-iv regime \u2014 clean structure available",
+      "deciding_reason": "high conviction bearish, low-iv regime \u2014 clean structure available",
       "sector": "Communication Services",
-      "timestamp": "2026-12-21T21:17:00.227335"
+      "timestamp": "2026-12-22T19:35:03.931440"
     },
     {
       "symbol": "RXO",
@@ -148,11 +93,11 @@
       "conviction": "high",
       "regime": "low-iv",
       "structure": "long call / call debit spread",
-      "price": 28.6,
-      "ma50": 22.55,
-      "ma200": 20.33,
-      "iv_rank": 14.5,
-      "expected_move": 3.37,
+      "price": 28.5,
+      "ma50": 22.69,
+      "ma200": 20.41,
+      "iv_rank": 12.3,
+      "expected_move": 1.95,
       "flow": "accumulation",
       "max_loss": 100.0,
       "position_note": "",
@@ -167,35 +112,7 @@
       ],
       "deciding_reason": "high conviction bullish, low-iv regime \u2014 clean structure available",
       "sector": "Industrials",
-      "timestamp": "2026-12-21T21:17:41.505130"
-    },
-    {
-      "symbol": "PM",
-      "verdict": "TRADE",
-      "direction": "bullish",
-      "conviction": "high",
-      "regime": "high-iv",
-      "structure": "cash-secured put / put credit spread",
-      "price": 205.2,
-      "ma50": 191.28,
-      "ma200": 179.83,
-      "iv_rank": 100.0,
-      "expected_move": 21.75,
-      "flow": "accumulation",
-      "max_loss": 100.0,
-      "position_note": "",
-      "reasons_for": [
-        "price > 50-day MA",
-        "price > 200-day MA",
-        "golden cross",
-        "flow: accumulation"
-      ],
-      "reasons_against": [
-        "OI not reported by provider (free tier) \u2014 verify manually"
-      ],
-      "deciding_reason": "high conviction bullish, high-iv regime \u2014 clean structure available",
-      "sector": "Consumer Staples",
-      "timestamp": "2026-12-21T21:17:51.389058"
+      "timestamp": "2026-12-22T19:35:54.264260"
     },
     {
       "symbol": "XOM",
@@ -204,11 +121,11 @@
       "conviction": "high",
       "regime": "high-iv",
       "structure": "cash-secured put / put credit spread",
-      "price": 178.98,
-      "ma50": 163.69,
-      "ma200": 151.72,
-      "iv_rank": 60.6,
-      "expected_move": 10.93,
+      "price": 178.28,
+      "ma50": 164.19,
+      "ma200": 152.01,
+      "iv_rank": 60.1,
+      "expected_move": 7.65,
       "flow": "accumulation",
       "max_loss": 100.0,
       "position_note": "",
@@ -223,20 +140,48 @@
       ],
       "deciding_reason": "high conviction bullish, high-iv regime \u2014 clean structure available",
       "sector": "Energy",
-      "timestamp": "2026-12-21T21:18:17.993622"
+      "timestamp": "2026-12-22T19:36:25.069109"
+    },
+    {
+      "symbol": "EOG",
+      "verdict": "TRADE",
+      "direction": "bullish",
+      "conviction": "high",
+      "regime": "low-iv",
+      "structure": "long call / call debit spread",
+      "price": 157.65,
+      "ma50": 146.23,
+      "ma200": 134.59,
+      "iv_rank": 27.7,
+      "expected_move": 4.51,
+      "flow": "accumulation",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [
+        "price > 50-day MA",
+        "price > 200-day MA",
+        "golden cross",
+        "flow: accumulation"
+      ],
+      "reasons_against": [
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "high conviction bullish, low-iv regime \u2014 clean structure available",
+      "sector": "Energy",
+      "timestamp": "2026-12-22T19:36:27.958163"
     },
     {
       "symbol": "MOS",
       "verdict": "TRADE",
       "direction": "bearish",
       "conviction": "high",
-      "regime": "high-iv",
-      "structure": "call credit spread",
-      "price": 18.82,
-      "ma50": 22.93,
-      "ma200": 24.27,
-      "iv_rank": 51.0,
-      "expected_move": 2.76,
+      "regime": "low-iv",
+      "structure": "long put / put debit spread",
+      "price": 17.92,
+      "ma50": 22.83,
+      "ma200": 24.24,
+      "iv_rank": 27.9,
+      "expected_move": 0.58,
       "flow": "distribution",
       "max_loss": 100.0,
       "position_note": "",
@@ -248,9 +193,9 @@
         "flow: distribution",
         "OI not reported by provider (free tier) \u2014 verify manually"
       ],
-      "deciding_reason": "high conviction bearish, high-iv regime \u2014 clean structure available",
+      "deciding_reason": "high conviction bearish, low-iv regime \u2014 clean structure available",
       "sector": "Materials",
-      "timestamp": "2026-12-21T21:19:57.306096"
+      "timestamp": "2026-12-22T19:37:49.411107"
     },
     {
       "symbol": "ORCL",
@@ -259,9 +204,9 @@
       "conviction": "high",
       "regime": "unknown",
       "structure": "put debit or call credit spread",
-      "price": 128.23,
-      "ma50": 145.12,
-      "ma200": 160.19,
+      "price": 129.59,
+      "ma50": 144.77,
+      "ma200": 159.87,
       "iv_rank": null,
       "expected_move": null,
       "flow": "distribution",
@@ -276,7 +221,35 @@
       ],
       "deciding_reason": "high conviction bearish \u2014 verify IV regime before sizing",
       "sector": "Information Technology",
-      "timestamp": "2026-12-21T21:13:46.177923"
+      "timestamp": "2026-12-22T19:32:40.241888"
+    },
+    {
+      "symbol": "ADI",
+      "verdict": "WATCH",
+      "direction": "bullish",
+      "conviction": "high",
+      "regime": "unknown",
+      "structure": "call debit or put credit spread",
+      "price": 394.35,
+      "ma50": 383.4,
+      "ma200": 366.8,
+      "iv_rank": null,
+      "expected_move": null,
+      "flow": "accumulation",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [
+        "price > 50-day MA",
+        "price > 200-day MA",
+        "golden cross",
+        "flow: accumulation"
+      ],
+      "reasons_against": [
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "high conviction bullish \u2014 verify IV regime before sizing",
+      "sector": "Information Technology",
+      "timestamp": "2026-12-22T19:32:44.910598"
     },
     {
       "symbol": "CHTR",
@@ -285,9 +258,9 @@
       "conviction": "high",
       "regime": "unknown",
       "structure": "put debit or call credit spread",
-      "price": 110.11,
-      "ma50": 132.98,
-      "ma200": 169.86,
+      "price": 108.51,
+      "ma50": 132.1,
+      "ma200": 169.36,
       "iv_rank": null,
       "expected_move": null,
       "flow": "distribution",
@@ -302,7 +275,7 @@
       ],
       "deciding_reason": "high conviction bearish \u2014 verify IV regime before sizing",
       "sector": "Communication Services",
-      "timestamp": "2026-12-21T21:16:46.100433"
+      "timestamp": "2026-12-22T19:35:05.297861"
     },
     {
       "symbol": "PARA",
@@ -311,9 +284,9 @@
       "conviction": "high",
       "regime": "unknown",
       "structure": "put debit or call credit spread",
-      "price": 540,
-      "ma50": 1013.66,
-      "ma200": 10059.07,
+      "price": 551,
+      "ma50": 989.48,
+      "ma200": 9965.25,
       "iv_rank": null,
       "expected_move": null,
       "flow": "distribution",
@@ -329,18 +302,18 @@
       ],
       "deciding_reason": "high conviction bearish \u2014 verify IV regime before sizing",
       "sector": "Communication Services",
-      "timestamp": "2026-12-21T21:16:52.033009"
+      "timestamp": "2026-12-22T19:35:10.147590"
     },
     {
-      "symbol": "EOG",
+      "symbol": "COP",
       "verdict": "WATCH",
       "direction": "bullish",
       "conviction": "high",
       "regime": "unknown",
       "structure": "call debit or put credit spread",
-      "price": 158.01,
-      "ma50": 145.78,
-      "ma200": 134.32,
+      "price": 145.24,
+      "ma50": 132.32,
+      "ma200": 118.99,
       "iv_rank": null,
       "expected_move": null,
       "flow": "accumulation",
@@ -357,128 +330,20 @@
       ],
       "deciding_reason": "high conviction bullish \u2014 verify IV regime before sizing",
       "sector": "Energy",
-      "timestamp": "2026-12-21T21:18:21.521781"
+      "timestamp": "2026-12-22T19:36:26.989445"
     },
     {
       "symbol": "AAPL",
       "verdict": "WATCH",
       "direction": "bullish",
       "conviction": "med",
-      "regime": "unknown",
-      "structure": "call debit or put credit spread",
-      "price": 343.46,
-      "ma50": 325.7,
-      "ma200": 292.46,
-      "iv_rank": null,
-      "expected_move": null,
-      "flow": "neutral",
-      "max_loss": 100.0,
-      "position_note": "",
-      "reasons_for": [
-        "price > 50-day MA",
-        "price > 200-day MA",
-        "golden cross"
-      ],
-      "reasons_against": [
-        "OI not reported by provider (free tier) \u2014 verify manually"
-      ],
-      "deciding_reason": "med conviction \u2014 wait for confirmation",
-      "sector": "Information Technology",
-      "timestamp": "2026-12-21T21:13:40.630039"
-    },
-    {
-      "symbol": "MSFT",
-      "verdict": "WATCH",
-      "direction": "bullish",
-      "conviction": "med",
-      "regime": "unknown",
-      "structure": "call debit or put credit spread",
-      "price": 529.05,
-      "ma50": 505.53,
-      "ma200": 435.25,
-      "iv_rank": null,
-      "expected_move": null,
-      "flow": "neutral",
-      "max_loss": 100.0,
-      "position_note": "",
-      "reasons_for": [
-        "price > 50-day MA",
-        "price > 200-day MA",
-        "golden cross"
-      ],
-      "reasons_against": [
-        "OI not reported by provider (free tier) \u2014 verify manually"
-      ],
-      "deciding_reason": "med conviction \u2014 wait for confirmation",
-      "sector": "Information Technology",
-      "timestamp": "2026-12-21T21:13:41.792399"
-    },
-    {
-      "symbol": "AVGO",
-      "verdict": "WATCH",
-      "direction": "bearish",
-      "conviction": "med",
-      "regime": "unknown",
-      "structure": "put debit or call credit spread",
-      "price": 328.75,
-      "ma50": 365.73,
-      "ma200": 368.19,
-      "iv_rank": null,
-      "expected_move": null,
-      "flow": "neutral",
-      "max_loss": 100.0,
-      "position_note": "",
-      "reasons_for": [],
-      "reasons_against": [
-        "price < 50-day MA",
-        "price < 200-day MA",
-        "death cross",
-        "OI not reported by provider (free tier) \u2014 verify manually"
-      ],
-      "deciding_reason": "med conviction \u2014 wait for confirmation",
-      "sector": "Information Technology",
-      "timestamp": "2026-12-21T21:13:43.493961"
-    },
-    {
-      "symbol": "AMD",
-      "verdict": "WATCH",
-      "direction": "bullish",
-      "conviction": "med",
-      "regime": "unknown",
-      "structure": "call debit or put credit spread",
-      "price": 528.75,
-      "ma50": 537.14,
-      "ma200": 394.25,
-      "iv_rank": null,
-      "expected_move": null,
-      "flow": "accumulation",
-      "max_loss": 100.0,
-      "position_note": "",
-      "reasons_for": [
-        "price > 200-day MA",
-        "golden cross",
-        "flow: accumulation"
-      ],
-      "reasons_against": [
-        "price < 50-day MA",
-        "OI not reported by provider (free tier) \u2014 verify manually"
-      ],
-      "deciding_reason": "med conviction \u2014 wait for confirmation",
-      "sector": "Information Technology",
-      "timestamp": "2026-12-21T21:13:44.683919"
-    },
-    {
-      "symbol": "CRM",
-      "verdict": "WATCH",
-      "direction": "bullish",
-      "conviction": "med",
-      "regime": "unknown",
-      "structure": "call debit or put credit spread",
-      "price": 240.7,
-      "ma50": 230.12,
-      "ma200": 199.05,
-      "iv_rank": null,
-      "expected_move": null,
+      "regime": "low-iv",
+      "structure": "long call / call debit spread",
+      "price": 342.94,
+      "ma50": 326.29,
+      "ma200": 292.82,
+      "iv_rank": 0.0,
+      "expected_move": 4.06,
       "flow": "distribution",
       "max_loss": 100.0,
       "position_note": "",
@@ -493,20 +358,100 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Information Technology",
-      "timestamp": "2026-12-21T21:13:47.346798"
+      "timestamp": "2026-12-22T19:32:36.372210"
+    },
+    {
+      "symbol": "MSFT",
+      "verdict": "WATCH",
+      "direction": "bullish",
+      "conviction": "med",
+      "regime": "unknown",
+      "structure": "call debit or put credit spread",
+      "price": 533.52,
+      "ma50": 506.2,
+      "ma200": 435.5,
+      "iv_rank": null,
+      "expected_move": null,
+      "flow": "neutral",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [
+        "price > 50-day MA",
+        "price > 200-day MA",
+        "golden cross"
+      ],
+      "reasons_against": [
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Information Technology",
+      "timestamp": "2026-12-22T19:32:37.348067"
+    },
+    {
+      "symbol": "AVGO",
+      "verdict": "WATCH",
+      "direction": "bearish",
+      "conviction": "med",
+      "regime": "unknown",
+      "structure": "put debit or call credit spread",
+      "price": 334.59,
+      "ma50": 363.86,
+      "ma200": 368.13,
+      "iv_rank": null,
+      "expected_move": null,
+      "flow": "neutral",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [],
+      "reasons_against": [
+        "price < 50-day MA",
+        "price < 200-day MA",
+        "death cross",
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Information Technology",
+      "timestamp": "2026-12-22T19:32:38.772227"
+    },
+    {
+      "symbol": "CRM",
+      "verdict": "WATCH",
+      "direction": "bullish",
+      "conviction": "med",
+      "regime": "unknown",
+      "structure": "call debit or put credit spread",
+      "price": 242.45,
+      "ma50": 231.12,
+      "ma200": 198.94,
+      "iv_rank": null,
+      "expected_move": null,
+      "flow": "neutral",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [
+        "price > 50-day MA",
+        "price > 200-day MA",
+        "golden cross"
+      ],
+      "reasons_against": [
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Information Technology",
+      "timestamp": "2026-12-22T19:32:41.254501"
     },
     {
       "symbol": "IBM",
       "verdict": "WATCH",
       "direction": "bearish",
       "conviction": "med",
-      "regime": "high-iv",
-      "structure": "call credit spread",
-      "price": 232.14,
-      "ma50": 232.03,
-      "ma200": 251.69,
-      "iv_rank": 73.5,
-      "expected_move": 16.39,
+      "regime": "unknown",
+      "structure": "put debit or call credit spread",
+      "price": 236.39,
+      "ma50": 232.02,
+      "ma200": 251.39,
+      "iv_rank": null,
+      "expected_move": null,
       "flow": "distribution",
       "max_loss": 100.0,
       "position_note": "",
@@ -521,7 +466,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Information Technology",
-      "timestamp": "2026-12-21T21:13:49.675491"
+      "timestamp": "2026-12-22T19:32:43.111207"
     },
     {
       "symbol": "NOW",
@@ -530,12 +475,12 @@
       "conviction": "med",
       "regime": "unknown",
       "structure": "call debit or put credit spread",
-      "price": 141.97,
-      "ma50": 134.85,
-      "ma200": 115.03,
+      "price": 145.36,
+      "ma50": 135.26,
+      "ma200": 115.0,
       "iv_rank": null,
       "expected_move": null,
-      "flow": "distribution",
+      "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
       "reasons_for": [
@@ -544,12 +489,38 @@
         "golden cross"
       ],
       "reasons_against": [
-        "flow: distribution",
         "OI not reported by provider (free tier) \u2014 verify manually"
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Information Technology",
-      "timestamp": "2026-12-21T21:13:56.467811"
+      "timestamp": "2026-12-22T19:32:48.619692"
+    },
+    {
+      "symbol": "FTNT",
+      "verdict": "WATCH",
+      "direction": "bullish",
+      "conviction": "med",
+      "regime": "low-iv",
+      "structure": "long call / call debit spread",
+      "price": 171.5,
+      "ma50": 169.63,
+      "ma200": 124.33,
+      "iv_rank": 17.9,
+      "expected_move": 6.33,
+      "flow": "neutral",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [
+        "price > 50-day MA",
+        "price > 200-day MA",
+        "golden cross"
+      ],
+      "reasons_against": [
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Information Technology",
+      "timestamp": "2026-12-22T19:32:50.909756"
     },
     {
       "symbol": "VRSN",
@@ -558,11 +529,11 @@
       "conviction": "med",
       "regime": "low-iv",
       "structure": "long call / call debit spread",
-      "price": 302.335,
-      "ma50": 291.4,
-      "ma200": 268.61,
-      "iv_rank": 10.6,
-      "expected_move": 26.17,
+      "price": 306.48,
+      "ma50": 291.64,
+      "ma200": 268.93,
+      "iv_rank": 11.5,
+      "expected_move": 26.57,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -576,7 +547,34 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Information Technology",
-      "timestamp": "2026-12-21T21:14:03.122472"
+      "timestamp": "2026-12-22T19:32:53.209813"
+    },
+    {
+      "symbol": "NTAP",
+      "verdict": "WATCH",
+      "direction": "bullish",
+      "conviction": "med",
+      "regime": "low-iv",
+      "structure": "long call / call debit spread",
+      "price": 207.37,
+      "ma50": 202.4,
+      "ma200": 145.11,
+      "iv_rank": 20.6,
+      "expected_move": 23.36,
+      "flow": "neutral",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [
+        "price > 50-day MA",
+        "price > 200-day MA",
+        "golden cross"
+      ],
+      "reasons_against": [
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Information Technology",
+      "timestamp": "2026-12-22T19:32:56.519002"
     },
     {
       "symbol": "CDW",
@@ -585,11 +583,11 @@
       "conviction": "med",
       "regime": "mid-iv",
       "structure": "call debit or put credit spread",
-      "price": 150.48,
-      "ma50": 142.38,
-      "ma200": 131.8,
-      "iv_rank": 46.0,
-      "expected_move": 21.59,
+      "price": 152.645,
+      "ma50": 142.72,
+      "ma200": 131.88,
+      "iv_rank": 43.1,
+      "expected_move": 32.99,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -603,47 +601,20 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Information Technology",
-      "timestamp": "2026-12-21T21:14:08.626530"
-    },
-    {
-      "symbol": "FFIV",
-      "verdict": "WATCH",
-      "direction": "bullish",
-      "conviction": "med",
-      "regime": "mid-iv",
-      "structure": "call debit or put credit spread",
-      "price": 442.03,
-      "ma50": 423.75,
-      "ma200": 355.31,
-      "iv_rank": 32.0,
-      "expected_move": 63.27,
-      "flow": "neutral",
-      "max_loss": 100.0,
-      "position_note": "",
-      "reasons_for": [
-        "price > 50-day MA",
-        "price > 200-day MA",
-        "golden cross"
-      ],
-      "reasons_against": [
-        "OI not reported by provider (free tier) \u2014 verify manually"
-      ],
-      "deciding_reason": "med conviction \u2014 wait for confirmation",
-      "sector": "Information Technology",
-      "timestamp": "2026-12-21T21:14:11.843256"
+      "timestamp": "2026-12-22T19:32:57.519837"
     },
     {
       "symbol": "GEN",
       "verdict": "WATCH",
       "direction": "bearish",
       "conviction": "med",
-      "regime": "low-iv",
-      "structure": "long put / put debit spread",
-      "price": 24.16,
-      "ma50": 27.16,
-      "ma200": 24.39,
-      "iv_rank": 20.3,
-      "expected_move": 3.12,
+      "regime": "high-iv",
+      "structure": "call credit spread",
+      "price": 23.64,
+      "ma50": 27.05,
+      "ma200": 24.37,
+      "iv_rank": 57.6,
+      "expected_move": 8.86,
       "flow": "distribution",
       "max_loss": 100.0,
       "position_note": "",
@@ -658,33 +629,34 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Information Technology",
-      "timestamp": "2026-12-21T21:14:13.028613"
+      "timestamp": "2026-12-22T19:33:01.356005"
     },
     {
-      "symbol": "ANSS",
+      "symbol": "ZBRA",
       "verdict": "WATCH",
-      "direction": "bearish",
+      "direction": "bullish",
       "conviction": "med",
-      "regime": "high-iv",
-      "structure": "call credit spread",
-      "price": 8.29,
-      "ma50": null,
-      "ma200": null,
-      "iv_rank": 75.0,
-      "expected_move": 2.9,
-      "flow": "distribution",
+      "regime": "low-iv",
+      "structure": "long call / call debit spread",
+      "price": 375.77,
+      "ma50": 365.8,
+      "ma200": 274.41,
+      "iv_rank": 20.6,
+      "expected_move": 36.38,
+      "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
-      "reasons_for": [],
+      "reasons_for": [
+        "price > 50-day MA",
+        "price > 200-day MA",
+        "golden cross"
+      ],
       "reasons_against": [
-        "price < 50-day MA",
-        "price < 200-day MA",
-        "flow: distribution",
         "OI not reported by provider (free tier) \u2014 verify manually"
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Information Technology",
-      "timestamp": "2026-12-21T21:14:17.414668"
+      "timestamp": "2026-12-22T19:33:03.658296"
     },
     {
       "symbol": "TDY",
@@ -693,11 +665,11 @@
       "conviction": "med",
       "regime": "low-iv",
       "structure": "long put / put debit spread",
-      "price": 618.6,
-      "ma50": 624.17,
-      "ma200": 628.51,
-      "iv_rank": 18.5,
-      "expected_move": 49.4,
+      "price": 619.76,
+      "ma50": 622.73,
+      "ma200": 629.06,
+      "iv_rank": 1.8,
+      "expected_move": 36.23,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -710,20 +682,20 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Information Technology",
-      "timestamp": "2026-12-21T21:14:20.057665"
+      "timestamp": "2026-12-22T19:33:07.057852"
     },
     {
       "symbol": "LLY",
       "verdict": "WATCH",
       "direction": "bullish",
       "conviction": "med",
-      "regime": "low-iv",
-      "structure": "long call / call debit spread",
-      "price": 1257.03,
-      "ma50": 1180.35,
-      "ma200": 1079.91,
-      "iv_rank": 0.0,
-      "expected_move": 19.45,
+      "regime": "high-iv",
+      "structure": "cash-secured put / put credit spread",
+      "price": 1240.34,
+      "ma50": 1181.44,
+      "ma200": 1080.74,
+      "iv_rank": 52.2,
+      "expected_move": 43.55,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -737,7 +709,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Health Care",
-      "timestamp": "2026-12-21T21:14:22.941821"
+      "timestamp": "2026-12-22T19:33:09.398349"
     },
     {
       "symbol": "UNH",
@@ -746,9 +718,9 @@
       "conviction": "med",
       "regime": "unknown",
       "structure": "call debit or put credit spread",
-      "price": 401.43,
-      "ma50": 387.3,
-      "ma200": 359.1,
+      "price": 406.88,
+      "ma50": 387.29,
+      "ma200": 359.48,
       "iv_rank": null,
       "expected_move": null,
       "flow": "neutral",
@@ -764,34 +736,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Health Care",
-      "timestamp": "2026-12-21T21:14:24.118100"
-    },
-    {
-      "symbol": "MRK",
-      "verdict": "WATCH",
-      "direction": "bullish",
-      "conviction": "med",
-      "regime": "mid-iv",
-      "structure": "call debit or put credit spread",
-      "price": 145.95,
-      "ma50": 145.12,
-      "ma200": 124.87,
-      "iv_rank": 30.1,
-      "expected_move": 6.46,
-      "flow": "neutral",
-      "max_loss": 100.0,
-      "position_note": "",
-      "reasons_for": [
-        "price > 50-day MA",
-        "price > 200-day MA",
-        "golden cross"
-      ],
-      "reasons_against": [
-        "OI not reported by provider (free tier) \u2014 verify manually"
-      ],
-      "deciding_reason": "med conviction \u2014 wait for confirmation",
-      "sector": "Health Care",
-      "timestamp": "2026-12-21T21:14:27.037506"
+      "timestamp": "2026-12-22T19:33:10.357128"
     },
     {
       "symbol": "PFE",
@@ -800,11 +745,11 @@
       "conviction": "med",
       "regime": "high-iv",
       "structure": "cash-secured put / put credit spread",
-      "price": 29.58,
-      "ma50": 27.97,
-      "ma200": 26.56,
-      "iv_rank": 63.2,
-      "expected_move": 5.23,
+      "price": 29.44,
+      "ma50": 28.02,
+      "ma200": 26.59,
+      "iv_rank": 57.7,
+      "expected_move": 1.61,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -818,7 +763,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Health Care",
-      "timestamp": "2026-12-21T21:14:31.148528"
+      "timestamp": "2026-12-22T19:33:15.628980"
     },
     {
       "symbol": "AMGN",
@@ -827,11 +772,11 @@
       "conviction": "med",
       "regime": "low-iv",
       "structure": "long call / call debit spread",
-      "price": 432.49,
-      "ma50": 415.01,
-      "ma200": 368.9,
-      "iv_rank": 4.7,
-      "expected_move": 11.72,
+      "price": 424.94,
+      "ma50": 415.29,
+      "ma200": 369.39,
+      "iv_rank": 19.4,
+      "expected_move": 15.26,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -845,47 +790,46 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Health Care",
-      "timestamp": "2026-12-21T21:14:32.339770"
+      "timestamp": "2026-12-22T19:33:16.590249"
     },
     {
-      "symbol": "MDT",
+      "symbol": "SYK",
       "verdict": "WATCH",
-      "direction": "bullish",
+      "direction": "bearish",
       "conviction": "med",
       "regime": "low-iv",
-      "structure": "long call / call debit spread",
-      "price": 94.75,
-      "ma50": 90.89,
-      "ma200": 88.3,
-      "iv_rank": 25.4,
-      "expected_move": 3.14,
+      "structure": "long put / put debit spread",
+      "price": 297.94,
+      "ma50": 299.12,
+      "ma200": 326.37,
+      "iv_rank": 17.4,
+      "expected_move": 22.95,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
-      "reasons_for": [
-        "price > 50-day MA",
-        "price > 200-day MA",
-        "golden cross"
-      ],
+      "reasons_for": [],
       "reasons_against": [
+        "price < 50-day MA",
+        "price < 200-day MA",
+        "death cross",
         "OI not reported by provider (free tier) \u2014 verify manually"
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Health Care",
-      "timestamp": "2026-12-21T21:14:36.463612"
+      "timestamp": "2026-12-22T19:33:17.557699"
     },
     {
       "symbol": "CVS",
       "verdict": "WATCH",
       "direction": "bullish",
       "conviction": "med",
-      "regime": "mid-iv",
+      "regime": "unknown",
       "structure": "call debit or put credit spread",
-      "price": 92.36,
-      "ma50": 91.72,
-      "ma200": 88.18,
-      "iv_rank": 36.1,
-      "expected_move": 5.45,
+      "price": 92.68,
+      "ma50": 91.66,
+      "ma200": 88.25,
+      "iv_rank": null,
+      "expected_move": null,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -899,7 +843,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Health Care",
-      "timestamp": "2026-12-21T21:14:38.858448"
+      "timestamp": "2026-12-22T19:33:21.859211"
     },
     {
       "symbol": "CI",
@@ -908,11 +852,11 @@
       "conviction": "med",
       "regime": "high-iv",
       "structure": "cash-secured put / put credit spread",
-      "price": 302.3,
-      "ma50": 278.92,
-      "ma200": 280.43,
-      "iv_rank": 57.7,
-      "expected_move": 15.52,
+      "price": 298.5,
+      "ma50": 279.24,
+      "ma200": 280.55,
+      "iv_rank": 72.9,
+      "expected_move": 12.66,
       "flow": "accumulation",
       "max_loss": 100.0,
       "position_note": "",
@@ -927,7 +871,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Health Care",
-      "timestamp": "2026-12-21T21:14:40.064765"
+      "timestamp": "2026-12-22T19:33:22.866372"
     },
     {
       "symbol": "CNC",
@@ -936,11 +880,11 @@
       "conviction": "med",
       "regime": "low-iv",
       "structure": "long call / call debit spread",
-      "price": 69.16,
-      "ma50": 65.39,
-      "ma200": 54.15,
-      "iv_rank": 27.8,
-      "expected_move": 4.08,
+      "price": 68.63,
+      "ma50": 65.45,
+      "ma200": 54.28,
+      "iv_rank": 12.0,
+      "expected_move": 1.91,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -954,20 +898,47 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Health Care",
-      "timestamp": "2026-12-21T21:14:42.456225"
+      "timestamp": "2026-12-22T19:33:24.837293"
+    },
+    {
+      "symbol": "IQV",
+      "verdict": "WATCH",
+      "direction": "bullish",
+      "conviction": "med",
+      "regime": "low-iv",
+      "structure": "long call / call debit spread",
+      "price": 265.88,
+      "ma50": 260.56,
+      "ma200": 207.95,
+      "iv_rank": 0.9,
+      "expected_move": 22.78,
+      "flow": "neutral",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [
+        "price > 50-day MA",
+        "price > 200-day MA",
+        "golden cross"
+      ],
+      "reasons_against": [
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Health Care",
+      "timestamp": "2026-12-22T19:33:30.369275"
     },
     {
       "symbol": "TECH",
       "verdict": "WATCH",
       "direction": "bullish",
       "conviction": "med",
-      "regime": "low-iv",
-      "structure": "long call / call debit spread",
-      "price": 72.57,
-      "ma50": 72.38,
-      "ma200": 62.74,
-      "iv_rank": 7.5,
-      "expected_move": 4.29,
+      "regime": "unknown",
+      "structure": "call debit or put credit spread",
+      "price": 72.49,
+      "ma50": 72.39,
+      "ma200": 62.81,
+      "iv_rank": null,
+      "expected_move": null,
       "flow": "distribution",
       "max_loss": 100.0,
       "position_note": "",
@@ -982,7 +953,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Health Care",
-      "timestamp": "2026-12-21T21:14:51.961797"
+      "timestamp": "2026-12-22T19:33:32.734572"
     },
     {
       "symbol": "MCK",
@@ -991,11 +962,11 @@
       "conviction": "med",
       "regime": "low-iv",
       "structure": "long call / call debit spread",
-      "price": 1004.84,
-      "ma50": 896.43,
-      "ma200": 853.97,
-      "iv_rank": 3.0,
-      "expected_move": 72.2,
+      "price": 1010.43,
+      "ma50": 899.25,
+      "ma200": 854.92,
+      "iv_rank": 0.5,
+      "expected_move": 64.5,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -1009,7 +980,34 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Health Care",
-      "timestamp": "2026-12-21T21:14:57.155951"
+      "timestamp": "2026-12-22T19:33:36.946461"
+    },
+    {
+      "symbol": "MTD",
+      "verdict": "WATCH",
+      "direction": "bullish",
+      "conviction": "med",
+      "regime": "low-iv",
+      "structure": "long call / call debit spread",
+      "price": 1625.73,
+      "ma50": 1447.55,
+      "ma200": 1328.05,
+      "iv_rank": 16.2,
+      "expected_move": 112.96,
+      "flow": "neutral",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [
+        "price > 50-day MA",
+        "price > 200-day MA",
+        "golden cross"
+      ],
+      "reasons_against": [
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Health Care",
+      "timestamp": "2026-12-22T19:33:39.949108"
     },
     {
       "symbol": "WAT",
@@ -1018,11 +1016,11 @@
       "conviction": "med",
       "regime": "low-iv",
       "structure": "long call / call debit spread",
-      "price": 436.95,
-      "ma50": 420.52,
-      "ma200": 366.23,
-      "iv_rank": 13.5,
-      "expected_move": 42.61,
+      "price": 434.27,
+      "ma50": 421.07,
+      "ma200": 366.5,
+      "iv_rank": 14.2,
+      "expected_move": 42.21,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -1036,7 +1034,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Health Care",
-      "timestamp": "2026-12-21T21:15:05.859601"
+      "timestamp": "2026-12-22T19:33:44.089620"
     },
     {
       "symbol": "AON",
@@ -1045,11 +1043,11 @@
       "conviction": "med",
       "regime": "low-iv",
       "structure": "long put / put debit spread",
-      "price": 292.55,
-      "ma50": 311.56,
-      "ma200": 327.94,
-      "iv_rank": 10.6,
-      "expected_move": 23.52,
+      "price": 289.74,
+      "ma50": 310.19,
+      "ma200": 327.63,
+      "iv_rank": 7.5,
+      "expected_move": 20.71,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -1062,7 +1060,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Financials",
-      "timestamp": "2026-12-21T21:15:23.673794"
+      "timestamp": "2026-12-22T19:33:59.816829"
     },
     {
       "symbol": "AFL",
@@ -1071,11 +1069,11 @@
       "conviction": "med",
       "regime": "low-iv",
       "structure": "long call / call debit spread",
-      "price": 119.97,
-      "ma50": 116.54,
-      "ma200": 115.31,
-      "iv_rank": 24.1,
-      "expected_move": 4.3,
+      "price": 118.67,
+      "ma50": 116.42,
+      "ma200": 115.35,
+      "iv_rank": 1.1,
+      "expected_move": 1.1,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -1089,7 +1087,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Financials",
-      "timestamp": "2026-12-21T21:15:27.778050"
+      "timestamp": "2026-12-22T19:34:03.207616"
     },
     {
       "symbol": "ALL",
@@ -1098,12 +1096,12 @@
       "conviction": "med",
       "regime": "low-iv",
       "structure": "long call / call debit spread",
-      "price": 247.88,
-      "ma50": 246.92,
-      "ma200": 225.96,
-      "iv_rank": 22.6,
-      "expected_move": 29.85,
-      "flow": "distribution",
+      "price": 246.85,
+      "ma50": 246.52,
+      "ma200": 226.15,
+      "iv_rank": 17.1,
+      "expected_move": 16.29,
+      "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
       "reasons_for": [
@@ -1112,12 +1110,63 @@
         "golden cross"
       ],
       "reasons_against": [
-        "flow: distribution",
         "OI not reported by provider (free tier) \u2014 verify manually"
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Financials",
-      "timestamp": "2026-12-21T21:15:28.961825"
+      "timestamp": "2026-12-22T19:34:04.194169"
+    },
+    {
+      "symbol": "TFC",
+      "verdict": "WATCH",
+      "direction": "bearish",
+      "conviction": "med",
+      "regime": "high-iv",
+      "structure": "call credit spread",
+      "price": 46.32,
+      "ma50": 49.05,
+      "ma200": 49.59,
+      "iv_rank": 84.3,
+      "expected_move": 4.28,
+      "flow": "neutral",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [],
+      "reasons_against": [
+        "price < 50-day MA",
+        "price < 200-day MA",
+        "death cross",
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Financials",
+      "timestamp": "2026-12-22T19:34:07.423486"
+    },
+    {
+      "symbol": "HBAN",
+      "verdict": "WATCH",
+      "direction": "bearish",
+      "conviction": "med",
+      "regime": "low-iv",
+      "structure": "long put / put debit spread",
+      "price": 15.23,
+      "ma50": 16.3,
+      "ma200": 16.79,
+      "iv_rank": 10.1,
+      "expected_move": 1.18,
+      "flow": "neutral",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [],
+      "reasons_against": [
+        "price < 50-day MA",
+        "price < 200-day MA",
+        "death cross",
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Financials",
+      "timestamp": "2026-12-22T19:34:08.842488"
     },
     {
       "symbol": "KEY",
@@ -1126,11 +1175,11 @@
       "conviction": "med",
       "regime": "low-iv",
       "structure": "long put / put debit spread",
-      "price": 19.99,
-      "ma50": 21.28,
+      "price": 19.92,
+      "ma50": 21.22,
       "ma200": 21.56,
-      "iv_rank": 17.9,
-      "expected_move": 2.03,
+      "iv_rank": 24.1,
+      "expected_move": 2.3,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -1143,51 +1192,51 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Financials",
-      "timestamp": "2026-12-21T21:15:35.823045"
+      "timestamp": "2026-12-22T19:34:09.828456"
     },
     {
-      "symbol": "TSLA",
+      "symbol": "AMZN",
+      "verdict": "WATCH",
+      "direction": "bullish",
+      "conviction": "med",
+      "regime": "low-iv",
+      "structure": "long call / call debit spread",
+      "price": 262.45,
+      "ma50": 256.84,
+      "ma200": 242.89,
+      "iv_rank": 0.0,
+      "expected_move": 4.15,
+      "flow": "neutral",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [
+        "price > 50-day MA",
+        "price > 200-day MA",
+        "golden cross"
+      ],
+      "reasons_against": [
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Consumer Discretionary",
+      "timestamp": "2026-12-22T19:34:20.220079"
+    },
+    {
+      "symbol": "HD",
       "verdict": "WATCH",
       "direction": "bearish",
       "conviction": "med",
-      "regime": "unknown",
+      "regime": "mid-iv",
       "structure": "put debit or call credit spread",
-      "price": 354.72,
-      "ma50": 359.46,
-      "ma200": 387.99,
-      "iv_rank": null,
-      "expected_move": null,
+      "price": 309.88,
+      "ma50": 312.26,
+      "ma200": 336.11,
+      "iv_rank": 32.3,
+      "expected_move": 8.74,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
       "reasons_for": [],
-      "reasons_against": [
-        "price < 50-day MA",
-        "price < 200-day MA",
-        "death cross"
-      ],
-      "deciding_reason": "med conviction \u2014 wait for confirmation",
-      "sector": "Consumer Discretionary",
-      "timestamp": "2026-12-21T21:15:49.062156"
-    },
-    {
-      "symbol": "NKE",
-      "verdict": "WATCH",
-      "direction": "bearish",
-      "conviction": "med",
-      "regime": "low-iv",
-      "structure": "long put / put debit spread",
-      "price": 37.13,
-      "ma50": 37.55,
-      "ma200": 47.4,
-      "iv_rank": 29.6,
-      "expected_move": 1.97,
-      "flow": "accumulation",
-      "max_loss": 100.0,
-      "position_note": "",
-      "reasons_for": [
-        "flow: accumulation"
-      ],
       "reasons_against": [
         "price < 50-day MA",
         "price < 200-day MA",
@@ -1196,7 +1245,33 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Consumer Discretionary",
-      "timestamp": "2026-12-21T21:15:52.671316"
+      "timestamp": "2026-12-22T19:34:21.594518"
+    },
+    {
+      "symbol": "MCD",
+      "verdict": "WATCH",
+      "direction": "bearish",
+      "conviction": "med",
+      "regime": "high-iv",
+      "structure": "call credit spread",
+      "price": 242.67,
+      "ma50": 251.83,
+      "ma200": 285.64,
+      "iv_rank": 58.5,
+      "expected_move": 11.38,
+      "flow": "neutral",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [],
+      "reasons_against": [
+        "price < 50-day MA",
+        "price < 200-day MA",
+        "death cross",
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Consumer Discretionary",
+      "timestamp": "2026-12-22T19:34:22.635091"
     },
     {
       "symbol": "LOW",
@@ -1205,11 +1280,11 @@
       "conviction": "med",
       "regime": "mid-iv",
       "structure": "put debit or call credit spread",
-      "price": 197.38,
-      "ma50": 199.78,
-      "ma200": 228.78,
-      "iv_rank": 40.2,
-      "expected_move": 11.13,
+      "price": 195.92,
+      "ma50": 199.23,
+      "ma200": 228.55,
+      "iv_rank": 46.4,
+      "expected_move": 8.56,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -1222,20 +1297,20 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Consumer Discretionary",
-      "timestamp": "2026-12-21T21:15:53.878064"
+      "timestamp": "2026-12-22T19:34:24.724088"
     },
     {
       "symbol": "CMG",
       "verdict": "WATCH",
       "direction": "bearish",
       "conviction": "med",
-      "regime": "high-iv",
-      "structure": "call credit spread",
-      "price": 29.89,
-      "ma50": 33.9,
-      "ma200": 34.55,
-      "iv_rank": 69.3,
-      "expected_move": 2.55,
+      "regime": "mid-iv",
+      "structure": "put debit or call credit spread",
+      "price": 29.85,
+      "ma50": 33.84,
+      "ma200": 34.51,
+      "iv_rank": 42.8,
+      "expected_move": 1.29,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -1248,7 +1323,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Consumer Discretionary",
-      "timestamp": "2026-12-21T21:15:56.700837"
+      "timestamp": "2026-12-22T19:34:26.962156"
     },
     {
       "symbol": "F",
@@ -1257,11 +1332,11 @@
       "conviction": "med",
       "regime": "low-iv",
       "structure": "long put / put debit spread",
-      "price": 12.43,
-      "ma50": 13.32,
+      "price": 12.18,
+      "ma50": 13.28,
       "ma200": 13.43,
-      "iv_rank": 13.4,
-      "expected_move": 0.39,
+      "iv_rank": 4.5,
+      "expected_move": 0.57,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -1274,7 +1349,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Consumer Discretionary",
-      "timestamp": "2026-12-21T21:15:58.429338"
+      "timestamp": "2026-12-22T19:34:28.363320"
     },
     {
       "symbol": "ROST",
@@ -1283,9 +1358,9 @@
       "conviction": "med",
       "regime": "unknown",
       "structure": "call debit or put credit spread",
-      "price": 236.89,
-      "ma50": 233.31,
-      "ma200": 220.18,
+      "price": 238.66,
+      "ma50": 232.98,
+      "ma200": 220.47,
       "iv_rank": null,
       "expected_move": null,
       "flow": "neutral",
@@ -1301,7 +1376,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Consumer Discretionary",
-      "timestamp": "2026-12-21T21:16:00.667749"
+      "timestamp": "2026-12-22T19:34:30.191733"
     },
     {
       "symbol": "LEN",
@@ -1310,9 +1385,9 @@
       "conviction": "med",
       "regime": "unknown",
       "structure": "put debit or call credit spread",
-      "price": 77.08,
-      "ma50": 81.86,
-      "ma200": 92.69,
+      "price": 75.87,
+      "ma50": 81.62,
+      "ma200": 92.55,
       "iv_rank": null,
       "expected_move": null,
       "flow": "neutral",
@@ -1326,34 +1401,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Consumer Discretionary",
-      "timestamp": "2026-12-21T21:16:03.024076"
-    },
-    {
-      "symbol": "GPC",
-      "verdict": "WATCH",
-      "direction": "bullish",
-      "conviction": "med",
-      "regime": "low-iv",
-      "structure": "long call / call debit spread",
-      "price": 133.96,
-      "ma50": 132.15,
-      "ma200": 120.1,
-      "iv_rank": 12.5,
-      "expected_move": 11.01,
-      "flow": "neutral",
-      "max_loss": 100.0,
-      "position_note": "",
-      "reasons_for": [
-        "price > 50-day MA",
-        "price > 200-day MA",
-        "golden cross"
-      ],
-      "reasons_against": [
-        "OI not reported by provider (free tier) \u2014 verify manually"
-      ],
-      "deciding_reason": "med conviction \u2014 wait for confirmation",
-      "sector": "Consumer Discretionary",
-      "timestamp": "2026-12-21T21:16:11.586936"
+      "timestamp": "2026-12-22T19:34:32.256806"
     },
     {
       "symbol": "WYNN",
@@ -1362,11 +1410,11 @@
       "conviction": "med",
       "regime": "low-iv",
       "structure": "long put / put debit spread",
-      "price": 75.6,
-      "ma50": 88.01,
-      "ma200": 100.65,
-      "iv_rank": 10.1,
-      "expected_move": 2.5,
+      "price": 75.98,
+      "ma50": 87.48,
+      "ma200": 100.43,
+      "iv_rank": 9.3,
+      "expected_move": 1.74,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -1379,20 +1427,20 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Consumer Discretionary",
-      "timestamp": "2026-12-21T21:16:14.023133"
+      "timestamp": "2026-12-22T19:34:40.772273"
     },
     {
       "symbol": "NCLH",
       "verdict": "WATCH",
       "direction": "bearish",
       "conviction": "med",
-      "regime": "mid-iv",
-      "structure": "put debit or call credit spread",
-      "price": 15.05,
-      "ma50": 15.87,
-      "ma200": 19.07,
-      "iv_rank": 32.2,
-      "expected_move": 0.98,
+      "regime": "high-iv",
+      "structure": "call credit spread",
+      "price": 15.24,
+      "ma50": 15.79,
+      "ma200": 19.04,
+      "iv_rank": 100.0,
+      "expected_move": 1.79,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -1405,7 +1453,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Consumer Discretionary",
-      "timestamp": "2026-12-21T21:16:19.285551"
+      "timestamp": "2026-12-22T19:34:44.532174"
     },
     {
       "symbol": "DRI",
@@ -1414,11 +1462,11 @@
       "conviction": "med",
       "regime": "low-iv",
       "structure": "long call / call debit spread",
-      "price": 216.35,
-      "ma50": 211.53,
-      "ma200": 204.86,
-      "iv_rank": 6.6,
-      "expected_move": 21.78,
+      "price": 216.24,
+      "ma50": 211.58,
+      "ma200": 205.02,
+      "iv_rank": 8.8,
+      "expected_move": 23.02,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -1432,7 +1480,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Consumer Discretionary",
-      "timestamp": "2026-12-21T21:16:22.786940"
+      "timestamp": "2026-12-22T19:34:47.350042"
     },
     {
       "symbol": "POOL",
@@ -1441,11 +1489,11 @@
       "conviction": "med",
       "regime": "low-iv",
       "structure": "long put / put debit spread",
-      "price": 172.57,
-      "ma50": 176.15,
-      "ma200": 205.08,
-      "iv_rank": 17.3,
-      "expected_move": 18.26,
+      "price": 168.07,
+      "ma50": 175.39,
+      "ma200": 204.78,
+      "iv_rank": 23.0,
+      "expected_move": 20.65,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -1458,7 +1506,33 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Consumer Discretionary",
-      "timestamp": "2026-12-21T21:16:25.745126"
+      "timestamp": "2026-12-22T19:34:49.794026"
+    },
+    {
+      "symbol": "TPR",
+      "verdict": "WATCH",
+      "direction": "bearish",
+      "conviction": "med",
+      "regime": "low-iv",
+      "structure": "long put / put debit spread",
+      "price": 117.71,
+      "ma50": 122.4,
+      "ma200": 138.03,
+      "iv_rank": 23.2,
+      "expected_move": 4.38,
+      "flow": "neutral",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [],
+      "reasons_against": [
+        "price < 50-day MA",
+        "price < 200-day MA",
+        "death cross",
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Consumer Discretionary",
+      "timestamp": "2026-12-22T19:34:54.128669"
     },
     {
       "symbol": "EBAY",
@@ -1467,9 +1541,9 @@
       "conviction": "med",
       "regime": "unknown",
       "structure": "call debit or put credit spread",
-      "price": 120.28,
-      "ma50": 107.64,
-      "ma200": 102.51,
+      "price": 120.47,
+      "ma50": 107.81,
+      "ma200": 102.67,
       "iv_rank": null,
       "expected_move": null,
       "flow": "neutral",
@@ -1485,20 +1559,20 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Consumer Discretionary",
-      "timestamp": "2026-12-21T21:16:32.235144"
+      "timestamp": "2026-12-22T19:34:55.071484"
     },
     {
       "symbol": "ETSY",
       "verdict": "WATCH",
       "direction": "bullish",
       "conviction": "med",
-      "regime": "unknown",
+      "regime": "mid-iv",
       "structure": "call debit or put credit spread",
-      "price": 85.14,
+      "price": 85.26,
       "ma50": 77.18,
-      "ma200": 66.83,
-      "iv_rank": null,
-      "expected_move": null,
+      "ma200": 66.98,
+      "iv_rank": 41.5,
+      "expected_move": 3.99,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -1512,103 +1586,20 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Consumer Discretionary",
-      "timestamp": "2026-12-21T21:16:33.388935"
+      "timestamp": "2026-12-22T19:34:56.093520"
     },
     {
       "symbol": "META",
       "verdict": "WATCH",
       "direction": "bullish",
       "conviction": "med",
-      "regime": "unknown",
-      "structure": "call debit or put credit spread",
-      "price": 709.325,
-      "ma50": 655.24,
-      "ma200": 631.98,
-      "iv_rank": null,
-      "expected_move": null,
-      "flow": "neutral",
-      "max_loss": 100.0,
-      "position_note": "",
-      "reasons_for": [
-        "price > 50-day MA",
-        "price > 200-day MA",
-        "golden cross"
-      ],
-      "reasons_against": [
-        "OI not reported by provider (free tier) \u2014 verify manually"
-      ],
-      "deciding_reason": "med conviction \u2014 wait for confirmation",
-      "sector": "Communication Services",
-      "timestamp": "2026-12-21T21:16:36.906114"
-    },
-    {
-      "symbol": "GOOGL",
-      "verdict": "WATCH",
-      "direction": "bearish",
-      "conviction": "med",
-      "regime": "unknown",
-      "structure": "put debit or call credit spread",
-      "price": 340.59,
-      "ma50": 344.58,
-      "ma200": 340.9,
-      "iv_rank": null,
-      "expected_move": null,
-      "flow": "distribution",
-      "max_loss": 100.0,
-      "position_note": "",
-      "reasons_for": [
-        "golden cross"
-      ],
-      "reasons_against": [
-        "price < 50-day MA",
-        "price < 200-day MA",
-        "flow: distribution",
-        "OI not reported by provider (free tier) \u2014 verify manually"
-      ],
-      "deciding_reason": "med conviction \u2014 wait for confirmation",
-      "sector": "Communication Services",
-      "timestamp": "2026-12-21T21:16:38.057802"
-    },
-    {
-      "symbol": "GOOG",
-      "verdict": "WATCH",
-      "direction": "bearish",
-      "conviction": "med",
       "regime": "low-iv",
-      "structure": "long put / put debit spread",
-      "price": 336.91,
-      "ma50": 341.45,
-      "ma200": 339.13,
-      "iv_rank": 7.4,
-      "expected_move": 8.66,
-      "flow": "distribution",
-      "max_loss": 100.0,
-      "position_note": "",
-      "reasons_for": [
-        "golden cross"
-      ],
-      "reasons_against": [
-        "price < 50-day MA",
-        "price < 200-day MA",
-        "flow: distribution",
-        "OI not reported by provider (free tier) \u2014 verify manually"
-      ],
-      "deciding_reason": "med conviction \u2014 wait for confirmation",
-      "sector": "Communication Services",
-      "timestamp": "2026-12-21T21:16:39.275155"
-    },
-    {
-      "symbol": "DIS",
-      "verdict": "WATCH",
-      "direction": "bullish",
-      "conviction": "med",
-      "regime": "high-iv",
-      "structure": "cash-secured put / put credit spread",
-      "price": 110.59,
-      "ma50": 106.11,
-      "ma200": 103.59,
-      "iv_rank": 98.0,
-      "expected_move": 10.0,
+      "structure": "long call / call debit spread",
+      "price": 705.44,
+      "ma50": 657.51,
+      "ma200": 632.2,
+      "iv_rank": 27.9,
+      "expected_move": 13.03,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -1622,20 +1613,20 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Communication Services",
-      "timestamp": "2026-12-21T21:16:41.656258"
+      "timestamp": "2026-12-22T19:34:59.137038"
     },
     {
-      "symbol": "CMCSA",
+      "symbol": "NFLX",
       "verdict": "WATCH",
       "direction": "bearish",
       "conviction": "med",
       "regime": "mid-iv",
       "structure": "put debit or call credit spread",
-      "price": 21.9,
-      "ma50": 24.12,
-      "ma200": 26.39,
-      "iv_rank": 38.5,
-      "expected_move": 1.54,
+      "price": 69.85,
+      "ma50": 75.01,
+      "ma200": 82.76,
+      "iv_rank": 41.4,
+      "expected_move": 3.88,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -1648,7 +1639,86 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Communication Services",
-      "timestamp": "2026-12-21T21:16:43.235974"
+      "timestamp": "2026-12-22T19:35:00.943769"
+    },
+    {
+      "symbol": "DIS",
+      "verdict": "WATCH",
+      "direction": "bullish",
+      "conviction": "med",
+      "regime": "unknown",
+      "structure": "call debit or put credit spread",
+      "price": 109.59,
+      "ma50": 106.21,
+      "ma200": 103.57,
+      "iv_rank": null,
+      "expected_move": null,
+      "flow": "neutral",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [
+        "price > 50-day MA",
+        "price > 200-day MA",
+        "golden cross"
+      ],
+      "reasons_against": [
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Communication Services",
+      "timestamp": "2026-12-22T19:35:01.884834"
+    },
+    {
+      "symbol": "CMCSA",
+      "verdict": "WATCH",
+      "direction": "bearish",
+      "conviction": "med",
+      "regime": "low-iv",
+      "structure": "long put / put debit spread",
+      "price": 21.9,
+      "ma50": 24.05,
+      "ma200": 26.35,
+      "iv_rank": 14.9,
+      "expected_move": 0.61,
+      "flow": "neutral",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [],
+      "reasons_against": [
+        "price < 50-day MA",
+        "price < 200-day MA",
+        "death cross",
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Communication Services",
+      "timestamp": "2026-12-22T19:35:02.947001"
+    },
+    {
+      "symbol": "TMUS",
+      "verdict": "WATCH",
+      "direction": "bearish",
+      "conviction": "med",
+      "regime": "unknown",
+      "structure": "put debit or call credit spread",
+      "price": 156.09,
+      "ma50": 172.41,
+      "ma200": 189.02,
+      "iv_rank": null,
+      "expected_move": null,
+      "flow": "neutral",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [],
+      "reasons_against": [
+        "price < 50-day MA",
+        "price < 200-day MA",
+        "death cross",
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Communication Services",
+      "timestamp": "2026-12-22T19:35:06.260217"
     },
     {
       "symbol": "EA",
@@ -1676,7 +1746,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Communication Services",
-      "timestamp": "2026-12-21T21:16:48.472916"
+      "timestamp": "2026-12-22T19:35:07.225948"
     },
     {
       "symbol": "WBD",
@@ -1703,7 +1773,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Communication Services",
-      "timestamp": "2026-12-21T21:16:57.281198"
+      "timestamp": "2026-12-22T19:35:16.658368"
     },
     {
       "symbol": "NWSA",
@@ -1712,11 +1782,11 @@
       "conviction": "med",
       "regime": "low-iv",
       "structure": "long call / call debit spread",
-      "price": 30.03,
-      "ma50": 29.56,
-      "ma200": 26.71,
-      "iv_rank": 16.8,
-      "expected_move": 5.81,
+      "price": 30.06,
+      "ma50": 29.59,
+      "ma200": 26.73,
+      "iv_rank": 10.2,
+      "expected_move": 2.2,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -1730,18 +1800,44 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Communication Services",
-      "timestamp": "2026-12-21T21:16:58.512123"
+      "timestamp": "2026-12-22T19:35:17.667708"
     },
     {
       "symbol": "UPS",
       "verdict": "WATCH",
       "direction": "bearish",
       "conviction": "med",
+      "regime": "high-iv",
+      "structure": "call credit spread",
+      "price": 97.46,
+      "ma50": 99.29,
+      "ma200": 104.7,
+      "iv_rank": 78.4,
+      "expected_move": 5.36,
+      "flow": "neutral",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [],
+      "reasons_against": [
+        "price < 50-day MA",
+        "price < 200-day MA",
+        "death cross",
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Industrials",
+      "timestamp": "2026-12-22T19:35:23.417316"
+    },
+    {
+      "symbol": "BA",
+      "verdict": "WATCH",
+      "direction": "bearish",
+      "conviction": "med",
       "regime": "unknown",
       "structure": "put debit or call credit spread",
-      "price": 97.48,
-      "ma50": 99.43,
-      "ma200": 104.71,
+      "price": 191.42,
+      "ma50": 204.51,
+      "ma200": 219.37,
       "iv_rank": null,
       "expected_move": null,
       "flow": "neutral",
@@ -1756,46 +1852,20 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Industrials",
-      "timestamp": "2026-12-21T21:17:05.035390"
-    },
-    {
-      "symbol": "BA",
-      "verdict": "WATCH",
-      "direction": "bearish",
-      "conviction": "med",
-      "regime": "mid-iv",
-      "structure": "put debit or call credit spread",
-      "price": 190.21,
-      "ma50": 205.37,
-      "ma200": 219.5,
-      "iv_rank": 44.8,
-      "expected_move": 7.55,
-      "flow": "neutral",
-      "max_loss": 100.0,
-      "position_note": "",
-      "reasons_for": [],
-      "reasons_against": [
-        "price < 50-day MA",
-        "price < 200-day MA",
-        "death cross",
-        "OI not reported by provider (free tier) \u2014 verify manually"
-      ],
-      "deciding_reason": "med conviction \u2014 wait for confirmation",
-      "sector": "Industrials",
-      "timestamp": "2026-12-21T21:17:07.859508"
+      "timestamp": "2026-12-22T19:35:25.652893"
     },
     {
       "symbol": "NOC",
       "verdict": "WATCH",
       "direction": "bearish",
       "conviction": "med",
-      "regime": "mid-iv",
-      "structure": "put debit or call credit spread",
-      "price": 519.86,
-      "ma50": 526.18,
-      "ma200": 594.03,
-      "iv_rank": 45.2,
-      "expected_move": 23.21,
+      "regime": "high-iv",
+      "structure": "call credit spread",
+      "price": 510.65,
+      "ma50": 524.96,
+      "ma200": 593.74,
+      "iv_rank": 55.8,
+      "expected_move": 18.56,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -1808,7 +1878,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Industrials",
-      "timestamp": "2026-12-21T21:17:09.044866"
+      "timestamp": "2026-12-22T19:35:26.633631"
     },
     {
       "symbol": "GWW",
@@ -1817,11 +1887,11 @@
       "conviction": "med",
       "regime": "low-iv",
       "structure": "long call / call debit spread",
-      "price": 1330.7,
-      "ma50": 1292.38,
-      "ma200": 1220.36,
-      "iv_rank": 9.1,
-      "expected_move": 92.47,
+      "price": 1318.06,
+      "ma50": 1293.19,
+      "ma200": 1221.9,
+      "iv_rank": 7.2,
+      "expected_move": 84.44,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -1835,20 +1905,20 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Industrials",
-      "timestamp": "2026-12-21T21:17:17.068484"
+      "timestamp": "2026-12-22T19:35:33.302886"
     },
     {
-      "symbol": "AAL",
+      "symbol": "LUV",
       "verdict": "WATCH",
       "direction": "bearish",
       "conviction": "med",
       "regime": "low-iv",
       "structure": "long put / put debit spread",
-      "price": 11.88,
-      "ma50": 13.42,
-      "ma200": 13.69,
-      "iv_rank": 8.3,
-      "expected_move": 0.45,
+      "price": 38.8,
+      "ma50": 40.99,
+      "ma200": 43.49,
+      "iv_rank": 1.3,
+      "expected_move": 0.71,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -1861,20 +1931,20 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Industrials",
-      "timestamp": "2026-12-21T21:17:24.317410"
+      "timestamp": "2026-12-22T19:35:40.384440"
     },
     {
-      "symbol": "EXPD",
+      "symbol": "FAST",
       "verdict": "WATCH",
       "direction": "bullish",
       "conviction": "med",
       "regime": "low-iv",
       "structure": "long call / call debit spread",
-      "price": 195.91,
-      "ma50": 189.04,
-      "ma200": 164.87,
-      "iv_rank": 16.9,
-      "expected_move": 21.83,
+      "price": 51.02,
+      "ma50": 50.38,
+      "ma200": 46.74,
+      "iv_rank": 9.1,
+      "expected_move": 3.42,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -1888,20 +1958,20 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Industrials",
-      "timestamp": "2026-12-21T21:17:26.734137"
+      "timestamp": "2026-12-22T19:35:46.300580"
     },
     {
       "symbol": "GNRC",
       "verdict": "WATCH",
       "direction": "bearish",
       "conviction": "med",
-      "regime": "unknown",
-      "structure": "put debit or call credit spread",
-      "price": 192.68,
-      "ma50": 202.87,
-      "ma200": 216.17,
-      "iv_rank": null,
-      "expected_move": null,
+      "regime": "low-iv",
+      "structure": "long put / put debit spread",
+      "price": 193.31,
+      "ma50": 202.49,
+      "ma200": 216.46,
+      "iv_rank": 26.4,
+      "expected_move": 11.31,
       "flow": "accumulation",
       "max_loss": 100.0,
       "position_note": "",
@@ -1916,7 +1986,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Industrials",
-      "timestamp": "2026-12-21T21:17:33.923861"
+      "timestamp": "2026-12-22T19:35:47.280389"
     },
     {
       "symbol": "TT",
@@ -1925,11 +1995,11 @@
       "conviction": "med",
       "regime": "low-iv",
       "structure": "long call / call debit spread",
-      "price": 458.89,
-      "ma50": 455.07,
-      "ma200": 451.68,
-      "iv_rank": 22.0,
-      "expected_move": 52.9,
+      "price": 465.04,
+      "ma50": 454.72,
+      "ma200": 452.06,
+      "iv_rank": 16.8,
+      "expected_move": 46.48,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -1943,20 +2013,47 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Industrials",
-      "timestamp": "2026-12-21T21:17:38.558698"
+      "timestamp": "2026-12-22T19:35:51.259380"
+    },
+    {
+      "symbol": "JCI",
+      "verdict": "WATCH",
+      "direction": "bullish",
+      "conviction": "med",
+      "regime": "low-iv",
+      "structure": "long call / call debit spread",
+      "price": 148.22,
+      "ma50": 147.41,
+      "ma200": 139.48,
+      "iv_rank": 28.6,
+      "expected_move": 3.74,
+      "flow": "neutral",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [
+        "price > 50-day MA",
+        "price > 200-day MA",
+        "golden cross"
+      ],
+      "reasons_against": [
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Industrials",
+      "timestamp": "2026-12-22T19:35:52.239161"
     },
     {
       "symbol": "LHX",
       "verdict": "WATCH",
       "direction": "bearish",
       "conviction": "med",
-      "regime": "mid-iv",
-      "structure": "put debit or call credit spread",
-      "price": 248.51,
-      "ma50": 254.89,
-      "ma200": 307.96,
-      "iv_rank": 40.9,
-      "expected_move": 11.75,
+      "regime": "high-iv",
+      "structure": "call credit spread",
+      "price": 243.84,
+      "ma50": 254.04,
+      "ma200": 307.71,
+      "iv_rank": 94.1,
+      "expected_move": 14.61,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -1969,46 +2066,47 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Industrials",
-      "timestamp": "2026-12-21T21:17:45.611032"
+      "timestamp": "2026-12-22T19:35:57.762596"
     },
     {
-      "symbol": "PEP",
+      "symbol": "KO",
       "verdict": "WATCH",
-      "direction": "bearish",
+      "direction": "bullish",
       "conviction": "med",
       "regime": "low-iv",
-      "structure": "long put / put debit spread",
-      "price": 131.49,
-      "ma50": 134.47,
-      "ma200": 146.3,
-      "iv_rank": 23.0,
-      "expected_move": 4.49,
+      "structure": "long call / call debit spread",
+      "price": 93.42,
+      "ma50": 88.57,
+      "ma200": 81.08,
+      "iv_rank": 5.3,
+      "expected_move": 1.08,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
-      "reasons_for": [],
+      "reasons_for": [
+        "price > 50-day MA",
+        "price > 200-day MA",
+        "golden cross"
+      ],
       "reasons_against": [
-        "price < 50-day MA",
-        "price < 200-day MA",
-        "death cross",
         "OI not reported by provider (free tier) \u2014 verify manually"
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Consumer Staples",
-      "timestamp": "2026-12-21T21:17:48.516475"
+      "timestamp": "2026-12-22T19:35:59.167535"
     },
     {
       "symbol": "COST",
       "verdict": "WATCH",
       "direction": "bullish",
       "conviction": "med",
-      "regime": "unknown",
-      "structure": "call debit or put credit spread",
-      "price": 989.11,
-      "ma50": 933.79,
-      "ma200": 966.12,
-      "iv_rank": null,
-      "expected_move": null,
+      "regime": "low-iv",
+      "structure": "long call / call debit spread",
+      "price": 995.53,
+      "ma50": 934.74,
+      "ma200": 966.78,
+      "iv_rank": 23.4,
+      "expected_move": 19.71,
       "flow": "accumulation",
       "max_loss": 100.0,
       "position_note": "",
@@ -2023,7 +2121,34 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Consumer Staples",
-      "timestamp": "2026-12-21T21:17:49.677902"
+      "timestamp": "2026-12-22T19:36:01.115152"
+    },
+    {
+      "symbol": "PM",
+      "verdict": "WATCH",
+      "direction": "bullish",
+      "conviction": "med",
+      "regime": "high-iv",
+      "structure": "cash-secured put / put credit spread",
+      "price": 201.05,
+      "ma50": 191.51,
+      "ma200": 180.04,
+      "iv_rank": 80.3,
+      "expected_move": 12.42,
+      "flow": "neutral",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [
+        "price > 50-day MA",
+        "price > 200-day MA",
+        "golden cross"
+      ],
+      "reasons_against": [
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Consumer Staples",
+      "timestamp": "2026-12-22T19:36:02.520273"
     },
     {
       "symbol": "GIS",
@@ -2032,11 +2157,11 @@
       "conviction": "med",
       "regime": "mid-iv",
       "structure": "put debit or call credit spread",
-      "price": 33.13,
-      "ma50": 36.36,
-      "ma200": 38.05,
-      "iv_rank": 40.8,
-      "expected_move": 4.59,
+      "price": 32.57,
+      "ma50": 36.28,
+      "ma200": 37.98,
+      "iv_rank": 37.1,
+      "expected_move": 4.2,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -2049,7 +2174,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Consumer Staples",
-      "timestamp": "2026-12-21T21:17:58.187134"
+      "timestamp": "2026-12-22T19:36:08.403253"
     },
     {
       "symbol": "MKC",
@@ -2058,11 +2183,11 @@
       "conviction": "med",
       "regime": "mid-iv",
       "structure": "put debit or call credit spread",
-      "price": 46.35,
-      "ma50": 50.48,
-      "ma200": 54.34,
-      "iv_rank": 31.1,
-      "expected_move": 7.93,
+      "price": 45.86,
+      "ma50": 50.33,
+      "ma200": 54.23,
+      "iv_rank": 36.9,
+      "expected_move": 6.73,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -2075,7 +2200,33 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Consumer Staples",
-      "timestamp": "2026-12-21T21:18:04.750954"
+      "timestamp": "2026-12-22T19:36:13.963709"
+    },
+    {
+      "symbol": "CLX",
+      "verdict": "WATCH",
+      "direction": "bearish",
+      "conviction": "med",
+      "regime": "mid-iv",
+      "structure": "put debit or call credit spread",
+      "price": 85.56,
+      "ma50": 92.09,
+      "ma200": 100.56,
+      "iv_rank": 48.1,
+      "expected_move": 12.64,
+      "flow": "neutral",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [],
+      "reasons_against": [
+        "price < 50-day MA",
+        "price < 200-day MA",
+        "death cross",
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Consumer Staples",
+      "timestamp": "2026-12-22T19:36:15.995870"
     },
     {
       "symbol": "WBA",
@@ -2087,7 +2238,7 @@
       "price": 11.98,
       "ma50": null,
       "ma200": null,
-      "iv_rank": 2.9,
+      "iv_rank": 3.0,
       "expected_move": 2.76,
       "flow": null,
       "max_loss": 100.0,
@@ -2100,35 +2251,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Consumer Staples",
-      "timestamp": "2026-12-21T21:18:09.426436"
-    },
-    {
-      "symbol": "PPC",
-      "verdict": "WATCH",
-      "direction": "bearish",
-      "conviction": "med",
-      "regime": "low-iv",
-      "structure": "long put / put debit spread",
-      "price": 29.43,
-      "ma50": 29.2,
-      "ma200": 33.02,
-      "iv_rank": 0.6,
-      "expected_move": 3.3,
-      "flow": "distribution",
-      "max_loss": 100.0,
-      "position_note": "",
-      "reasons_for": [
-        "price > 50-day MA"
-      ],
-      "reasons_against": [
-        "price < 200-day MA",
-        "death cross",
-        "flow: distribution",
-        "OI not reported by provider (free tier) \u2014 verify manually"
-      ],
-      "deciding_reason": "med conviction \u2014 wait for confirmation",
-      "sector": "Consumer Staples",
-      "timestamp": "2026-12-21T21:18:11.658846"
+      "timestamp": "2026-12-22T19:36:17.919772"
     },
     {
       "symbol": "CVX",
@@ -2137,11 +2260,11 @@
       "conviction": "med",
       "regime": "low-iv",
       "structure": "long call / call debit spread",
-      "price": 224.99,
-      "ma50": 207.13,
-      "ma200": 189.87,
-      "iv_rank": 7.8,
-      "expected_move": 4.26,
+      "price": 224.37,
+      "ma50": 207.89,
+      "ma200": 190.23,
+      "iv_rank": 11.2,
+      "expected_move": 3.49,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -2155,34 +2278,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Energy",
-      "timestamp": "2026-12-21T21:18:19.193422"
-    },
-    {
-      "symbol": "COP",
-      "verdict": "WATCH",
-      "direction": "bullish",
-      "conviction": "med",
-      "regime": "unknown",
-      "structure": "call debit or put credit spread",
-      "price": 146.51,
-      "ma50": 131.77,
-      "ma200": 118.73,
-      "iv_rank": null,
-      "expected_move": null,
-      "flow": "neutral",
-      "max_loss": 100.0,
-      "position_note": "",
-      "reasons_for": [
-        "price > 50-day MA",
-        "price > 200-day MA",
-        "golden cross"
-      ],
-      "reasons_against": [
-        "OI not reported by provider (free tier) \u2014 verify manually"
-      ],
-      "deciding_reason": "med conviction \u2014 wait for confirmation",
-      "sector": "Energy",
-      "timestamp": "2026-12-21T21:18:20.353712"
+      "timestamp": "2026-12-22T19:36:26.047540"
     },
     {
       "symbol": "MPC",
@@ -2191,11 +2287,11 @@
       "conviction": "med",
       "regime": "low-iv",
       "structure": "long call / call debit spread",
-      "price": 478.07,
-      "ma50": 395.82,
-      "ma200": 276.35,
+      "price": 473.69,
+      "ma50": 399.33,
+      "ma200": 277.91,
       "iv_rank": 12.1,
-      "expected_move": 44.89,
+      "expected_move": 43.58,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -2209,7 +2305,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Energy",
-      "timestamp": "2026-12-21T21:18:23.248723"
+      "timestamp": "2026-12-22T19:36:29.373105"
     },
     {
       "symbol": "VLO",
@@ -2218,9 +2314,9 @@
       "conviction": "med",
       "regime": "unknown",
       "structure": "call debit or put credit spread",
-      "price": 444.71,
-      "ma50": 381.63,
-      "ma200": 274.01,
+      "price": 433.31,
+      "ma50": 384.33,
+      "ma200": 275.36,
       "iv_rank": null,
       "expected_move": null,
       "flow": "neutral",
@@ -2236,7 +2332,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Energy",
-      "timestamp": "2026-12-21T21:18:24.401287"
+      "timestamp": "2026-12-22T19:36:30.360811"
     },
     {
       "symbol": "PSX",
@@ -2245,9 +2341,9 @@
       "conviction": "med",
       "regime": "unknown",
       "structure": "call debit or put credit spread",
-      "price": 293.17,
-      "ma50": 255.75,
-      "ma200": 191.67,
+      "price": 290.55,
+      "ma50": 257.48,
+      "ma200": 192.48,
       "iv_rank": null,
       "expected_move": null,
       "flow": "neutral",
@@ -2263,7 +2359,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Energy",
-      "timestamp": "2026-12-21T21:18:25.551247"
+      "timestamp": "2026-12-22T19:36:31.310117"
     },
     {
       "symbol": "OXY",
@@ -2272,9 +2368,9 @@
       "conviction": "med",
       "regime": "unknown",
       "structure": "call debit or put credit spread",
-      "price": 62.38,
-      "ma50": 59.32,
-      "ma200": 55.03,
+      "price": 62.72,
+      "ma50": 59.46,
+      "ma200": 55.14,
       "iv_rank": null,
       "expected_move": null,
       "flow": "neutral",
@@ -2290,20 +2386,20 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Energy",
-      "timestamp": "2026-12-21T21:18:26.712061"
+      "timestamp": "2026-12-22T19:36:32.251334"
     },
     {
       "symbol": "APA",
       "verdict": "WATCH",
       "direction": "bullish",
       "conviction": "med",
-      "regime": "mid-iv",
+      "regime": "unknown",
       "structure": "call debit or put credit spread",
-      "price": 49.15,
-      "ma50": 43.61,
-      "ma200": 36.43,
-      "iv_rank": 35.3,
-      "expected_move": 3.18,
+      "price": 49.76,
+      "ma50": 43.86,
+      "ma200": 36.56,
+      "iv_rank": null,
+      "expected_move": null,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -2317,7 +2413,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Energy",
-      "timestamp": "2026-12-21T21:18:30.953281"
+      "timestamp": "2026-12-22T19:36:35.870510"
     },
     {
       "symbol": "BKR",
@@ -2326,11 +2422,11 @@
       "conviction": "med",
       "regime": "low-iv",
       "structure": "long put / put debit spread",
-      "price": 55.7,
-      "ma50": 59.79,
-      "ma200": 59.9,
-      "iv_rank": 5.3,
-      "expected_move": 10.15,
+      "price": 55.81,
+      "ma50": 59.68,
+      "ma200": 59.95,
+      "iv_rank": 5.2,
+      "expected_move": 10.08,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -2343,7 +2439,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Energy",
-      "timestamp": "2026-12-21T21:18:33.364913"
+      "timestamp": "2026-12-22T19:36:37.828552"
     },
     {
       "symbol": "AR",
@@ -2352,11 +2448,11 @@
       "conviction": "med",
       "regime": "high-iv",
       "structure": "cash-secured put / put credit spread",
-      "price": 38.65,
-      "ma50": 36.86,
-      "ma200": 36.43,
-      "iv_rank": 66.2,
-      "expected_move": 2.69,
+      "price": 38.83,
+      "ma50": 36.94,
+      "ma200": 36.45,
+      "iv_rank": 100.0,
+      "expected_move": 2.7,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -2370,20 +2466,20 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Energy",
-      "timestamp": "2026-12-21T21:18:35.582228"
+      "timestamp": "2026-12-22T19:36:39.744043"
     },
     {
       "symbol": "LNG",
       "verdict": "WATCH",
       "direction": "bullish",
       "conviction": "med",
-      "regime": "unknown",
-      "structure": "call debit or put credit spread",
-      "price": 289.43,
-      "ma50": 276.13,
-      "ma200": 251.34,
-      "iv_rank": null,
-      "expected_move": null,
+      "regime": "low-iv",
+      "structure": "long call / call debit spread",
+      "price": 286.6,
+      "ma50": 276.74,
+      "ma200": 251.8,
+      "iv_rank": 12.7,
+      "expected_move": 8.68,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -2397,7 +2493,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Energy",
-      "timestamp": "2026-12-21T21:18:41.305737"
+      "timestamp": "2026-12-22T19:36:43.895922"
     },
     {
       "symbol": "CIVI",
@@ -2423,7 +2519,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Energy",
-      "timestamp": "2026-12-21T21:18:44.087568"
+      "timestamp": "2026-12-22T19:36:46.274548"
     },
     {
       "symbol": "SM",
@@ -2432,11 +2528,11 @@
       "conviction": "med",
       "regime": "mid-iv",
       "structure": "call debit or put credit spread",
-      "price": 39.5,
-      "ma50": 36.01,
-      "ma200": 29.28,
-      "iv_rank": 31.0,
-      "expected_move": 6.4,
+      "price": 38.89,
+      "ma50": 36.21,
+      "ma200": 29.38,
+      "iv_rank": 34.2,
+      "expected_move": 6.49,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -2450,7 +2546,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Energy",
-      "timestamp": "2026-12-21T21:18:45.333617"
+      "timestamp": "2026-12-22T19:36:47.267006"
     },
     {
       "symbol": "MTDR",
@@ -2459,11 +2555,11 @@
       "conviction": "med",
       "regime": "high-iv",
       "structure": "cash-secured put / put credit spread",
-      "price": 57.52,
-      "ma50": 55.68,
-      "ma200": 53.63,
-      "iv_rank": 70.7,
-      "expected_move": 10.26,
+      "price": 57.38,
+      "ma50": 55.85,
+      "ma200": 53.71,
+      "iv_rank": 73.1,
+      "expected_move": 10.21,
       "flow": "distribution",
       "max_loss": 100.0,
       "position_note": "",
@@ -2478,20 +2574,20 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Energy",
-      "timestamp": "2026-12-21T21:18:46.535944"
+      "timestamp": "2026-12-22T19:36:48.255977"
     },
     {
-      "symbol": "PCG",
+      "symbol": "NEE",
       "verdict": "WATCH",
       "direction": "bearish",
       "conviction": "med",
-      "regime": "high-iv",
-      "structure": "call credit spread",
-      "price": 13.09,
-      "ma50": 14.55,
-      "ma200": 16.38,
-      "iv_rank": 67.6,
-      "expected_move": 1.15,
+      "regime": "low-iv",
+      "structure": "long put / put debit spread",
+      "price": 78.17,
+      "ma50": 81.02,
+      "ma200": 87.28,
+      "iv_rank": 5.5,
+      "expected_move": 1.0,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -2504,7 +2600,87 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Utilities",
-      "timestamp": "2026-12-21T21:18:58.699610"
+      "timestamp": "2026-12-22T19:36:53.629410"
+    },
+    {
+      "symbol": "PCG",
+      "verdict": "WATCH",
+      "direction": "bearish",
+      "conviction": "med",
+      "regime": "mid-iv",
+      "structure": "put debit or call credit spread",
+      "price": 13.13,
+      "ma50": 14.46,
+      "ma200": 16.37,
+      "iv_rank": 47.2,
+      "expected_move": 0.64,
+      "flow": "accumulation",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [
+        "flow: accumulation"
+      ],
+      "reasons_against": [
+        "price < 50-day MA",
+        "price < 200-day MA",
+        "death cross",
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Utilities",
+      "timestamp": "2026-12-22T19:36:59.372533"
+    },
+    {
+      "symbol": "DTE",
+      "verdict": "WATCH",
+      "direction": "bearish",
+      "conviction": "med",
+      "regime": "low-iv",
+      "structure": "long put / put debit spread",
+      "price": 126.93,
+      "ma50": 131.51,
+      "ma200": 140.88,
+      "iv_rank": 22.8,
+      "expected_move": 12.1,
+      "flow": "neutral",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [],
+      "reasons_against": [
+        "price < 50-day MA",
+        "price < 200-day MA",
+        "death cross",
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Utilities",
+      "timestamp": "2026-12-22T19:37:02.260571"
+    },
+    {
+      "symbol": "FE",
+      "verdict": "WATCH",
+      "direction": "bearish",
+      "conviction": "med",
+      "regime": "low-iv",
+      "structure": "long put / put debit spread",
+      "price": 45.25,
+      "ma50": 45.57,
+      "ma200": 47.45,
+      "iv_rank": 13.9,
+      "expected_move": 3.68,
+      "flow": "neutral",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [],
+      "reasons_against": [
+        "price < 50-day MA",
+        "price < 200-day MA",
+        "death cross",
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Utilities",
+      "timestamp": "2026-12-22T19:37:04.229676"
     },
     {
       "symbol": "AVA",
@@ -2513,11 +2689,11 @@
       "conviction": "med",
       "regime": "low-iv",
       "structure": "long put / put debit spread",
-      "price": 36.67,
-      "ma50": 36.85,
-      "ma200": 39.83,
-      "iv_rank": 6.9,
-      "expected_move": 2.17,
+      "price": 36.12,
+      "ma50": 36.8,
+      "ma200": 39.81,
+      "iv_rank": 17.6,
+      "expected_move": 3.75,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -2530,33 +2706,7 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Utilities",
-      "timestamp": "2026-12-21T21:19:10.534911"
-    },
-    {
-      "symbol": "MGEE",
-      "verdict": "WATCH",
-      "direction": "bearish",
-      "conviction": "med",
-      "regime": "low-iv",
-      "structure": "long put / put debit spread",
-      "price": 72.27,
-      "ma50": 75.34,
-      "ma200": 77.85,
-      "iv_rank": 13.6,
-      "expected_move": 3.55,
-      "flow": "neutral",
-      "max_loss": 100.0,
-      "position_note": "",
-      "reasons_for": [],
-      "reasons_against": [
-        "price < 50-day MA",
-        "price < 200-day MA",
-        "death cross",
-        "OI not reported by provider (free tier) \u2014 verify manually"
-      ],
-      "deciding_reason": "med conviction \u2014 wait for confirmation",
-      "sector": "Utilities",
-      "timestamp": "2026-12-21T21:19:12.869927"
+      "timestamp": "2026-12-22T19:37:10.259803"
     },
     {
       "symbol": "WELL",
@@ -2565,11 +2715,11 @@
       "conviction": "med",
       "regime": "low-iv",
       "structure": "long call / call debit spread",
-      "price": 234.85,
-      "ma50": 233.43,
-      "ma200": 216.09,
-      "iv_rank": 17.0,
-      "expected_move": 18.96,
+      "price": 233.51,
+      "ma50": 233.37,
+      "ma200": 216.33,
+      "iv_rank": 25.4,
+      "expected_move": 22.09,
       "flow": "distribution",
       "max_loss": 100.0,
       "position_note": "",
@@ -2584,20 +2734,20 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Real Estate",
-      "timestamp": "2026-12-21T21:19:19.382786"
+      "timestamp": "2026-12-22T19:37:17.389330"
     },
     {
-      "symbol": "UDR",
+      "symbol": "KIM",
       "verdict": "WATCH",
       "direction": "bearish",
       "conviction": "med",
-      "regime": "low-iv",
-      "structure": "long put / put debit spread",
-      "price": 34.26,
-      "ma50": 35.54,
-      "ma200": 36.88,
-      "iv_rank": 17.7,
-      "expected_move": 5.57,
+      "regime": "high-iv",
+      "structure": "call credit spread",
+      "price": 22.69,
+      "ma50": 23.17,
+      "ma200": 23.39,
+      "iv_rank": 57.1,
+      "expected_move": 2.78,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -2610,7 +2760,87 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Real Estate",
-      "timestamp": "2026-12-21T21:19:36.714199"
+      "timestamp": "2026-12-22T19:37:21.934350"
+    },
+    {
+      "symbol": "UDR",
+      "verdict": "WATCH",
+      "direction": "bearish",
+      "conviction": "med",
+      "regime": "low-iv",
+      "structure": "long put / put debit spread",
+      "price": 33.84,
+      "ma50": 35.45,
+      "ma200": 36.87,
+      "iv_rank": 5.6,
+      "expected_move": 2.37,
+      "flow": "neutral",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [],
+      "reasons_against": [
+        "price < 50-day MA",
+        "price < 200-day MA",
+        "death cross",
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Real Estate",
+      "timestamp": "2026-12-22T19:37:32.056070"
+    },
+    {
+      "symbol": "CPT",
+      "verdict": "WATCH",
+      "direction": "bearish",
+      "conviction": "med",
+      "regime": "low-iv",
+      "structure": "long put / put debit spread",
+      "price": 97.85,
+      "ma50": 102.49,
+      "ma200": 106.31,
+      "iv_rank": 7.2,
+      "expected_move": 4.37,
+      "flow": "neutral",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [],
+      "reasons_against": [
+        "price < 50-day MA",
+        "price < 200-day MA",
+        "death cross",
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Real Estate",
+      "timestamp": "2026-12-22T19:37:33.039016"
+    },
+    {
+      "symbol": "TRNO",
+      "verdict": "WATCH",
+      "direction": "bearish",
+      "conviction": "med",
+      "regime": "low-iv",
+      "structure": "long put / put debit spread",
+      "price": 64.05,
+      "ma50": 66.19,
+      "ma200": 65.54,
+      "iv_rank": 7.8,
+      "expected_move": 3.55,
+      "flow": "distribution",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [
+        "golden cross"
+      ],
+      "reasons_against": [
+        "price < 50-day MA",
+        "price < 200-day MA",
+        "flow: distribution",
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Real Estate",
+      "timestamp": "2026-12-22T19:37:36.919152"
     },
     {
       "symbol": "MPW",
@@ -2622,7 +2852,7 @@
       "price": 5.02,
       "ma50": 5.24,
       "ma200": null,
-      "iv_rank": 17.0,
+      "iv_rank": 17.6,
       "expected_move": 2.01,
       "flow": "neutral",
       "max_loss": 100.0,
@@ -2635,20 +2865,20 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Real Estate",
-      "timestamp": "2026-12-21T21:19:44.224055"
+      "timestamp": "2026-12-22T19:37:38.858246"
     },
     {
-      "symbol": "NUE",
+      "symbol": "ECL",
       "verdict": "WATCH",
       "direction": "bullish",
       "conviction": "med",
       "regime": "low-iv",
       "structure": "long call / call debit spread",
-      "price": 256.29,
-      "ma50": 253.92,
-      "ma200": 219.11,
-      "iv_rank": 14.7,
-      "expected_move": 23.0,
+      "price": 285.94,
+      "ma50": 279.75,
+      "ma200": 274.93,
+      "iv_rank": 12.7,
+      "expected_move": 31.27,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -2662,46 +2892,20 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Materials",
-      "timestamp": "2026-12-21T21:19:51.303570"
+      "timestamp": "2026-12-22T19:37:41.843585"
     },
     {
-      "symbol": "PPG",
-      "verdict": "WATCH",
-      "direction": "bearish",
-      "conviction": "med",
-      "regime": "low-iv",
-      "structure": "long put / put debit spread",
-      "price": 107.39,
-      "ma50": 109.09,
-      "ma200": 112.08,
-      "iv_rank": 6.5,
-      "expected_move": 9.07,
-      "flow": "neutral",
-      "max_loss": 100.0,
-      "position_note": "",
-      "reasons_for": [],
-      "reasons_against": [
-        "price < 50-day MA",
-        "price < 200-day MA",
-        "death cross",
-        "OI not reported by provider (free tier) \u2014 verify manually"
-      ],
-      "deciding_reason": "med conviction \u2014 wait for confirmation",
-      "sector": "Materials",
-      "timestamp": "2026-12-21T21:20:06.380205"
-    },
-    {
-      "symbol": "ATI",
+      "symbol": "FCX",
       "verdict": "WATCH",
       "direction": "bullish",
       "conviction": "med",
-      "regime": "low-iv",
-      "structure": "long call / call debit spread",
-      "price": 185.59,
-      "ma50": 201.42,
-      "ma200": 170.85,
-      "iv_rank": 12.1,
-      "expected_move": 22.68,
+      "regime": "unknown",
+      "structure": "call debit or put credit spread",
+      "price": 69.75,
+      "ma50": 72.04,
+      "ma200": 64.78,
+      "iv_rank": null,
+      "expected_move": null,
       "flow": "accumulation",
       "max_loss": 100.0,
       "position_note": "",
@@ -2716,20 +2920,47 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Materials",
-      "timestamp": "2026-12-21T21:20:15.851311"
+      "timestamp": "2026-12-22T19:37:42.845622"
     },
     {
-      "symbol": "HWM",
+      "symbol": "NUE",
+      "verdict": "WATCH",
+      "direction": "bullish",
+      "conviction": "med",
+      "regime": "low-iv",
+      "structure": "long call / call debit spread",
+      "price": 260.73,
+      "ma50": 253.68,
+      "ma200": 219.59,
+      "iv_rank": 14.4,
+      "expected_move": 22.82,
+      "flow": "neutral",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [
+        "price > 50-day MA",
+        "price > 200-day MA",
+        "golden cross"
+      ],
+      "reasons_against": [
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Materials",
+      "timestamp": "2026-12-22T19:37:44.284594"
+    },
+    {
+      "symbol": "SON",
       "verdict": "WATCH",
       "direction": "bearish",
       "conviction": "med",
-      "regime": "unknown",
-      "structure": "put debit or call credit spread",
-      "price": 220.96,
-      "ma50": 245.71,
-      "ma200": 249.39,
-      "iv_rank": null,
-      "expected_move": null,
+      "regime": "low-iv",
+      "structure": "long put / put debit spread",
+      "price": 49.8,
+      "ma50": 52.07,
+      "ma200": 52.26,
+      "iv_rank": 13.5,
+      "expected_move": 7.25,
       "flow": "neutral",
       "max_loss": 100.0,
       "position_note": "",
@@ -2742,42 +2973,96 @@
       ],
       "deciding_reason": "med conviction \u2014 wait for confirmation",
       "sector": "Materials",
-      "timestamp": "2026-12-21T21:20:19.449169"
+      "timestamp": "2026-12-22T19:38:04.304366"
+    },
+    {
+      "symbol": "ATI",
+      "verdict": "WATCH",
+      "direction": "bullish",
+      "conviction": "med",
+      "regime": "low-iv",
+      "structure": "long call / call debit spread",
+      "price": 189.28,
+      "ma50": 200.65,
+      "ma200": 171.22,
+      "iv_rank": 2.8,
+      "expected_move": 19.32,
+      "flow": "accumulation",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [
+        "price > 200-day MA",
+        "golden cross",
+        "flow: accumulation"
+      ],
+      "reasons_against": [
+        "price < 50-day MA",
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Materials",
+      "timestamp": "2026-12-22T19:38:05.291143"
+    },
+    {
+      "symbol": "HWM",
+      "verdict": "WATCH",
+      "direction": "bearish",
+      "conviction": "med",
+      "regime": "high-iv",
+      "structure": "call credit spread",
+      "price": 220.03,
+      "ma50": 244.47,
+      "ma200": 249.46,
+      "iv_rank": 88.3,
+      "expected_move": 10.97,
+      "flow": "neutral",
+      "max_loss": 100.0,
+      "position_note": "",
+      "reasons_for": [],
+      "reasons_against": [
+        "price < 50-day MA",
+        "price < 200-day MA",
+        "death cross",
+        "OI not reported by provider (free tier) \u2014 verify manually"
+      ],
+      "deciding_reason": "med conviction \u2014 wait for confirmation",
+      "sector": "Materials",
+      "timestamp": "2026-12-22T19:38:08.235682"
     }
   ],
   "sector_summaries": {
     "Information Technology": {
       "sector": "Information Technology",
       "total": 45,
-      "trade_count": 2,
-      "watch_count": 14,
-      "pass_count": 28,
+      "trade_count": 0,
+      "watch_count": 15,
+      "pass_count": 29,
       "sector_bias": "bullish",
-      "bullish_pct": 33.0
+      "bullish_pct": 31.0
     },
     "Health Care": {
       "sector": "Health Care",
       "total": 47,
       "trade_count": 1,
-      "watch_count": 12,
-      "pass_count": 34,
+      "watch_count": 13,
+      "pass_count": 33,
       "sector_bias": "bullish",
-      "bullish_pct": 60.0
+      "bullish_pct": 57.0
     },
     "Financials": {
       "sector": "Financials",
       "total": 48,
-      "trade_count": 0,
-      "watch_count": 4,
-      "pass_count": 42,
+      "trade_count": 1,
+      "watch_count": 6,
+      "pass_count": 39,
       "sector_bias": "bullish",
-      "bullish_pct": 23.0
+      "bullish_pct": 25.0
     },
     "Consumer Discretionary": {
       "sector": "Consumer Discretionary",
       "total": 48,
-      "trade_count": 1,
-      "watch_count": 14,
+      "trade_count": 0,
+      "watch_count": 15,
       "pass_count": 33,
       "sector_bias": "bearish",
       "bullish_pct": 25.0
@@ -2788,23 +3073,23 @@
       "trade_count": 1,
       "watch_count": 10,
       "pass_count": 12,
-      "sector_bias": "bearish",
-      "bullish_pct": 25.0
+      "sector_bias": "mixed",
+      "bullish_pct": 33.0
     },
     "Industrials": {
       "sector": "Industrials",
       "total": 45,
       "trade_count": 1,
-      "watch_count": 9,
-      "pass_count": 35,
+      "watch_count": 10,
+      "pass_count": 34,
       "sector_bias": "mixed",
       "bullish_pct": 27.0
     },
     "Consumer Staples": {
       "sector": "Consumer Staples",
       "total": 29,
-      "trade_count": 1,
-      "watch_count": 6,
+      "trade_count": 0,
+      "watch_count": 7,
       "pass_count": 21,
       "sector_bias": "mixed",
       "bullish_pct": 38.0
@@ -2812,18 +3097,18 @@
     "Energy": {
       "sector": "Energy",
       "total": 34,
-      "trade_count": 1,
-      "watch_count": 14,
+      "trade_count": 2,
+      "watch_count": 13,
       "pass_count": 13,
       "sector_bias": "bullish",
-      "bullish_pct": 50.0
+      "bullish_pct": 47.0
     },
     "Utilities": {
       "sector": "Utilities",
       "total": 27,
       "trade_count": 0,
-      "watch_count": 3,
-      "pass_count": 24,
+      "watch_count": 5,
+      "pass_count": 22,
       "sector_bias": "bearish",
       "bullish_pct": 7.0
     },
@@ -2831,8 +3116,8 @@
       "sector": "Real Estate",
       "total": 35,
       "trade_count": 0,
-      "watch_count": 3,
-      "pass_count": 32,
+      "watch_count": 6,
+      "pass_count": 29,
       "sector_bias": "bearish",
       "bullish_pct": 3.0
     },
@@ -2840,17 +3125,17 @@
       "sector": "Materials",
       "total": 35,
       "trade_count": 1,
-      "watch_count": 4,
-      "pass_count": 29,
-      "sector_bias": "mixed",
-      "bullish_pct": 31.0
+      "watch_count": 6,
+      "pass_count": 27,
+      "sector_bias": "bearish",
+      "bullish_pct": 29.0
     }
   },
   "iv_history_stats": {
     "BAX": {
-      "points": 63,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.4555
+      "points": 64,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3028
     },
     "DVA": {
       "points": 1,
@@ -2863,9 +3148,9 @@
       "latest_iv": 0.4242
     },
     "ELV": {
-      "points": 92,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2843
+      "points": 93,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2898
     },
     "PODD": {
       "points": 118,
@@ -2873,13 +3158,13 @@
       "latest_iv": 1.3333
     },
     "RMD": {
-      "points": 109,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3298
+      "points": 110,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3193
     },
     "SYK": {
-      "points": 109,
-      "latest_date": "2026-12-21",
+      "points": 110,
+      "latest_date": "2026-12-22",
       "latest_iv": 0.3069
     },
     "VEEV": {
@@ -2893,14 +3178,14 @@
       "latest_iv": 0.1754
     },
     "WELL": {
-      "points": 99,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3148
+      "points": 100,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3768
     },
     "WST": {
-      "points": 104,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2476
+      "points": 105,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2568
     },
     "ZBH": {
       "points": 85,
@@ -2948,9 +3233,9 @@
       "latest_iv": 0.2549
     },
     "DTE": {
-      "points": 85,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.178
+      "points": 86,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2392
     },
     "DUK": {
       "points": 75,
@@ -2963,9 +3248,9 @@
       "latest_iv": 0.2831
     },
     "ETR": {
-      "points": 84,
-      "latest_date": "2026-12-17",
-      "latest_iv": 0.3786
+      "points": 85,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.1867
     },
     "EVRG": {
       "points": 76,
@@ -2973,19 +3258,19 @@
       "latest_iv": 0.4308
     },
     "EXC": {
-      "points": 59,
-      "latest_date": "2026-12-18",
-      "latest_iv": 0.189
+      "points": 60,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.1988
     },
     "FE": {
-      "points": 80,
-      "latest_date": "2026-12-18",
-      "latest_iv": 0.1615
+      "points": 81,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2038
     },
     "NEE": {
-      "points": 78,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.1641
+      "points": 79,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2455
     },
     "NI": {
       "points": 96,
@@ -2993,14 +3278,14 @@
       "latest_iv": 0.2227
     },
     "PCG": {
-      "points": 47,
-      "latest_date": "2026-12-21",
-      "latest_iv": 1.1917
+      "points": 48,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.9317
     },
     "PNW": {
-      "points": 95,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2093
+      "points": 96,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.1645
     },
     "PPL": {
       "points": 114,
@@ -3008,9 +3293,9 @@
       "latest_iv": 0.1575
     },
     "SRE": {
-      "points": 99,
-      "latest_date": "2026-12-18",
-      "latest_iv": 0.2152
+      "points": 100,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2581
     },
     "SO": {
       "points": 60,
@@ -3033,9 +3318,9 @@
       "latest_iv": 0.4844
     },
     "AVY": {
-      "points": 114,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2488
+      "points": 115,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2652
     },
     "IP": {
       "points": 76,
@@ -3053,14 +3338,14 @@
       "latest_iv": 0.3643
     },
     "IT": {
-      "points": 89,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.5084
+      "points": 90,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.4836
     },
     "CDW": {
-      "points": 79,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.5595
+      "points": 80,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.5422
     },
     "SWKS": {
       "points": 55,
@@ -3068,29 +3353,29 @@
       "latest_iv": 0.6578
     },
     "FFIV": {
-      "points": 87,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.5582
+      "points": 88,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.4709
     },
     "GEN": {
-      "points": 102,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.5044
+      "points": 103,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.9406
     },
     "ZBRA": {
-      "points": 86,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3243
+      "points": 87,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3857
     },
     "TDY": {
-      "points": 56,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3114
+      "points": 57,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2329
     },
     "PFE": {
-      "points": 99,
-      "latest_date": "2026-12-21",
-      "latest_iv": 1.1262
+      "points": 100,
+      "latest_date": "2026-12-22",
+      "latest_iv": 1.042
     },
     "HOLX": {
       "points": 116,
@@ -3103,39 +3388,39 @@
       "latest_iv": 0.4408
     },
     "MOH": {
-      "points": 78,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.4394
+      "points": 79,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.4362
     },
     "MCO": {
-      "points": 71,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2472
+      "points": 72,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2729
     },
     "CB": {
-      "points": 85,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.1075
+      "points": 86,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.1895
     },
     "TRV": {
-      "points": 111,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2056
+      "points": 112,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.1989
     },
     "AON": {
-      "points": 99,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3135
+      "points": 100,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2848
     },
     "MMC": {
-      "points": 148,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.7789
+      "points": 149,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.7943
     },
     "MET": {
-      "points": 107,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2386
+      "points": 108,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2474
     },
     "PRU": {
       "points": 67,
@@ -3148,9 +3433,9 @@
       "latest_iv": 0.9551
     },
     "TFC": {
-      "points": 101,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2743
+      "points": 102,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3678
     },
     "SYF": {
       "points": 79,
@@ -3173,9 +3458,9 @@
       "latest_iv": 0.2641
     },
     "WBS": {
-      "points": 143,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3346
+      "points": 144,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3421
     },
     "AIG": {
       "points": 78,
@@ -3183,9 +3468,9 @@
       "latest_iv": 0.2711
     },
     "F": {
-      "points": 77,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.425
+      "points": 78,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3167
     },
     "ORLY": {
       "points": 88,
@@ -3198,9 +3483,9 @@
       "latest_iv": 0.6587
     },
     "AN": {
-      "points": 99,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3799
+      "points": 100,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3453
     },
     "GPC": {
       "points": 85,
@@ -3208,14 +3493,14 @@
       "latest_iv": 0.3206
     },
     "DPZ": {
-      "points": 111,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.4425
+      "points": 112,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.4
     },
     "POOL": {
-      "points": 104,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.4127
+      "points": 105,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.4894
     },
     "MAT": {
       "points": 94,
@@ -3223,9 +3508,9 @@
       "latest_iv": 0.4553
     },
     "PVH": {
-      "points": 96,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.4246
+      "points": 97,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.4213
     },
     "CZR": {
       "points": 71,
@@ -3243,9 +3528,9 @@
       "latest_iv": 0.5519
     },
     "NWSA": {
-      "points": 78,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3448
+      "points": 79,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.292
     },
     "NWS": {
       "points": 78,
@@ -3258,24 +3543,24 @@
       "latest_iv": 0.6514
     },
     "EXPD": {
-      "points": 124,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2772
+      "points": 125,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2198
     },
     "ODFL": {
-      "points": 90,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3053
+      "points": 91,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3322
     },
     "XPO": {
-      "points": 76,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3877
+      "points": 77,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.4063
     },
     "CARR": {
-      "points": 66,
-      "latest_date": "2026-12-21",
-      "latest_iv": 1.0044
+      "points": 67,
+      "latest_date": "2026-12-22",
+      "latest_iv": 1.2162
     },
     "OTIS": {
       "points": 130,
@@ -3283,44 +3568,44 @@
       "latest_iv": 0.2795
     },
     "TT": {
-      "points": 92,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.4496
+      "points": 93,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3982
     },
     "JCI": {
-      "points": 94,
-      "latest_date": "2026-12-08",
-      "latest_iv": 0.5137
+      "points": 95,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.4826
     },
     "XYL": {
-      "points": 108,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3342
+      "points": 109,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.305
     },
     "RXO": {
-      "points": 86,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2933
+      "points": 87,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2727
     },
     "MO": {
-      "points": 88,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3213
+      "points": 89,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.336
     },
     "MDLZ": {
-      "points": 90,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2309
+      "points": 91,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3151
     },
     "GIS": {
-      "points": 104,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.5398
+      "points": 105,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.5131
     },
     "CPB": {
-      "points": 79,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2782
+      "points": 80,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2306
     },
     "HRL": {
       "points": 72,
@@ -3328,24 +3613,24 @@
       "latest_iv": 1.564
     },
     "MKC": {
-      "points": 99,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3503
+      "points": 100,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.368
     },
     "CLX": {
-      "points": 116,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3672
+      "points": 117,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.5884
     },
     "PPC": {
-      "points": 116,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.4377
+      "points": 117,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3783
     },
     "CALM": {
-      "points": 118,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3294
+      "points": 119,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.4518
     },
     "THS": {
       "points": 66,
@@ -3353,24 +3638,24 @@
       "latest_iv": 4.34
     },
     "MPC": {
-      "points": 114,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3662
+      "points": 115,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3665
     },
     "HAL": {
-      "points": 66,
-      "latest_date": "2026-12-21",
-      "latest_iv": 1.3735
+      "points": 67,
+      "latest_date": "2026-12-22",
+      "latest_iv": 2.0655
     },
     "BKR": {
-      "points": 95,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3733
+      "points": 96,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3721
     },
     "RRC": {
-      "points": 58,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.4965
+      "points": 59,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2208
     },
     "WMB": {
       "points": 79,
@@ -3398,14 +3683,14 @@
       "latest_iv": 0.3773
     },
     "FANG": {
-      "points": 101,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3041
+      "points": 102,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2949
     },
     "MTDR": {
-      "points": 94,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.6953
+      "points": 95,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.7086
     },
     "CNX": {
       "points": 67,
@@ -3423,14 +3708,14 @@
       "latest_iv": 0.2404
     },
     "POR": {
-      "points": 84,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2692
+      "points": 85,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.1602
     },
     "MGEE": {
-      "points": 78,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.1916
+      "points": 79,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2356
     },
     "CCI": {
       "points": 103,
@@ -3458,39 +3743,39 @@
       "latest_iv": 0.3309
     },
     "ARE": {
-      "points": 96,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.5116
+      "points": 97,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.4901
     },
     "KIM": {
-      "points": 106,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2131
+      "points": 107,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3073
     },
     "REG": {
-      "points": 94,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.1856
+      "points": 95,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2272
     },
     "FRT": {
-      "points": 95,
-      "latest_date": "2026-12-12",
-      "latest_iv": 0.297
+      "points": 96,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2173
     },
     "NNN": {
-      "points": 103,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.1768
+      "points": 104,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2358
     },
     "VICI": {
-      "points": 127,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2255
+      "points": 128,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2672
     },
     "GLPI": {
-      "points": 125,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2674
+      "points": 126,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.1427
     },
     "SBAC": {
       "points": 106,
@@ -3498,9 +3783,9 @@
       "latest_iv": 0.3195
     },
     "REXR": {
-      "points": 65,
-      "latest_date": "2026-12-18",
-      "latest_iv": 0.3471
+      "points": 66,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3071
     },
     "SUI": {
       "points": 94,
@@ -3508,24 +3793,24 @@
       "latest_iv": 0.2418
     },
     "UDR": {
-      "points": 92,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2899
-    },
-    "CPT": {
-      "points": 97,
-      "latest_date": "2026-12-21",
+      "points": 93,
+      "latest_date": "2026-12-22",
       "latest_iv": 0.1759
     },
+    "CPT": {
+      "points": 98,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.1779
+    },
     "MAA": {
-      "points": 93,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.191
+      "points": 94,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2146
     },
     "ESS": {
-      "points": 81,
-      "latest_date": "2026-10-29",
-      "latest_iv": 0.2525
+      "points": 82,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2064
     },
     "INVH": {
       "points": 96,
@@ -3538,9 +3823,9 @@
       "latest_iv": 0.3034
     },
     "AIR": {
-      "points": 88,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.5064
+      "points": 89,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.5844
     },
     "LIN": {
       "points": 78,
@@ -3548,39 +3833,39 @@
       "latest_iv": 0.2998
     },
     "APD": {
-      "points": 99,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.1697
+      "points": 100,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.1748
     },
     "FMC": {
-      "points": 96,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.6991
+      "points": 97,
+      "latest_date": "2026-12-22",
+      "latest_iv": 1.151
     },
     "OLN": {
-      "points": 115,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.4723
+      "points": 116,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.5763
     },
     "RPM": {
-      "points": 99,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3661
+      "points": 100,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3682
     },
     "SON": {
-      "points": 103,
-      "latest_date": "2026-12-10",
-      "latest_iv": 0.4527
+      "points": 104,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3652
     },
     "ATI": {
-      "points": 107,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.4766
+      "points": 108,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.4066
     },
     "CMC": {
-      "points": 112,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.429
+      "points": 113,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.5095
     },
     "SLGN": {
       "points": 100,
@@ -3623,9 +3908,9 @@
       "latest_iv": 1.3236
     },
     "NTAP": {
-      "points": 111,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.4278
+      "points": 112,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.4487
     },
     "EPAM": {
       "points": 86,
@@ -3643,19 +3928,19 @@
       "latest_iv": 0.5984
     },
     "AMGN": {
-      "points": 53,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.366
+      "points": 54,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.6863
     },
     "GILD": {
-      "points": 29,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.6073
+      "points": 30,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.6758
     },
     "CI": {
-      "points": 48,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.6936
+      "points": 49,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.8105
     },
     "IDXX": {
       "points": 101,
@@ -3663,9 +3948,9 @@
       "latest_iv": 0.7922
     },
     "IQV": {
-      "points": 94,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3372
+      "points": 95,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3413
     },
     "HSIC": {
       "points": 97,
@@ -3678,14 +3963,14 @@
       "latest_iv": 0.1052
     },
     "VTRS": {
-      "points": 98,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2756
+      "points": 99,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2795
     },
     "ALGN": {
-      "points": 42,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.1434
+      "points": 43,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.6251
     },
     "DXCM": {
       "points": 84,
@@ -3693,19 +3978,19 @@
       "latest_iv": 1.3577
     },
     "MRNA": {
-      "points": 27,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.7754
+      "points": 28,
+      "latest_date": "2026-12-22",
+      "latest_iv": 1.0538
     },
     "MTD": {
-      "points": 73,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2522
+      "points": 74,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2768
     },
     "RVTY": {
-      "points": 102,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.4251
+      "points": 103,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.456
     },
     "SOLV": {
       "points": 103,
@@ -3718,9 +4003,9 @@
       "latest_iv": 0.2822
     },
     "WAT": {
-      "points": 98,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3803
+      "points": 99,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3872
     },
     "JPM": {
       "points": 63,
@@ -3738,9 +4023,9 @@
       "latest_iv": 0.4563
     },
     "AXP": {
-      "points": 61,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.1896
+      "points": 62,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2461
     },
     "SPGI": {
       "points": 16,
@@ -3748,24 +4033,24 @@
       "latest_iv": 1.0191
     },
     "ICE": {
-      "points": 55,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.6598
+      "points": 56,
+      "latest_date": "2026-12-22",
+      "latest_iv": 1.0449
     },
     "CME": {
-      "points": 38,
-      "latest_date": "2026-12-08",
-      "latest_iv": 1.0747
+      "points": 39,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.683
     },
     "PGR": {
-      "points": 65,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3819
+      "points": 66,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2922
     },
     "ALL": {
-      "points": 118,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2995
+      "points": 119,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2629
     },
     "USB": {
       "points": 78,
@@ -3778,14 +4063,14 @@
       "latest_iv": 1.0144
     },
     "HBAN": {
-      "points": 80,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3511
+      "points": 81,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3089
     },
     "KEY": {
-      "points": 98,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2521
+      "points": 99,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2902
     },
     "CFG": {
       "points": 88,
@@ -3818,19 +4103,19 @@
       "latest_iv": 0.276
     },
     "ALLY": {
-      "points": 67,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3378
+      "points": 68,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3464
     },
     "HD": {
-      "points": 73,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3177
+      "points": 74,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.5389
     },
     "MCD": {
-      "points": 82,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.8465
+      "points": 83,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.8956
     },
     "SBUX": {
       "points": 76,
@@ -3848,9 +4133,9 @@
       "latest_iv": 0.6846
     },
     "CMG": {
-      "points": 82,
-      "latest_date": "2026-12-21",
-      "latest_iv": 1.1507
+      "points": 83,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.8275
     },
     "GM": {
       "points": 72,
@@ -3858,34 +4143,34 @@
       "latest_iv": 0.4782
     },
     "DHI": {
-      "points": 60,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3415
+      "points": 61,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.4312
     },
     "PHM": {
-      "points": 46,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.5102
+      "points": 47,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3801
     },
     "BBY": {
-      "points": 48,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.4274
+      "points": 49,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.4099
     },
     "MGM": {
-      "points": 61,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3053
+      "points": 62,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3845
     },
     "WYNN": {
-      "points": 67,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.4468
+      "points": 68,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.4367
     },
     "HLT": {
-      "points": 54,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2916
+      "points": 55,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2913
     },
     "RCL": {
       "points": 56,
@@ -3908,9 +4193,9 @@
       "latest_iv": 0.6698
     },
     "DRI": {
-      "points": 87,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2504
+      "points": 88,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.267
     },
     "YUM": {
       "points": 99,
@@ -3918,29 +4203,29 @@
       "latest_iv": 0.3844
     },
     "HAS": {
-      "points": 62,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3299
+      "points": 63,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.4205
     },
     "RL": {
-      "points": 102,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3059
+      "points": 103,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2926
     },
     "TPR": {
-      "points": 29,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.4228
+      "points": 30,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.7106
     },
     "ETSY": {
-      "points": 40,
-      "latest_date": "2026-11-03",
-      "latest_iv": 1.3982
+      "points": 41,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.8948
     },
     "LVS": {
-      "points": 80,
-      "latest_date": "2026-12-21",
-      "latest_iv": 1.0574
+      "points": 81,
+      "latest_date": "2026-12-22",
+      "latest_iv": 1.28
     },
     "DIS": {
       "points": 59,
@@ -3958,9 +4243,9 @@
       "latest_iv": 0.4215
     },
     "MTCH": {
-      "points": 113,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3442
+      "points": 114,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3725
     },
     "FOXA": {
       "points": 56,
@@ -3983,9 +4268,9 @@
       "latest_iv": 1.2912
     },
     "UPS": {
-      "points": 46,
-      "latest_date": "2026-12-16",
-      "latest_iv": 0.9634
+      "points": 47,
+      "latest_date": "2026-12-22",
+      "latest_iv": 1.0514
     },
     "RTX": {
       "points": 29,
@@ -4008,14 +4293,14 @@
       "latest_iv": 0.2649
     },
     "AME": {
-      "points": 110,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2277
+      "points": 111,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2787
     },
     "FTV": {
-      "points": 102,
-      "latest_date": "2026-12-17",
-      "latest_iv": 0.3066
+      "points": 103,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3843
     },
     "SWK": {
       "points": 80,
@@ -4023,9 +4308,9 @@
       "latest_iv": 0.69
     },
     "GWW": {
-      "points": 81,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.271
+      "points": 82,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2552
     },
     "NSC": {
       "points": 96,
@@ -4033,34 +4318,34 @@
       "latest_iv": 0.302
     },
     "UNP": {
-      "points": 70,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2408
+      "points": 71,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2072
     },
     "AAL": {
-      "points": 62,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.5081
+      "points": 63,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.46
     },
     "CHRW": {
-      "points": 96,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3614
+      "points": 97,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3692
     },
     "FAST": {
-      "points": 95,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2397
+      "points": 96,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.267
     },
     "GNRC": {
-      "points": 31,
-      "latest_date": "2026-12-02",
-      "latest_iv": 2.6919
+      "points": 32,
+      "latest_date": "2026-12-22",
+      "latest_iv": 1.1175
     },
     "IEX": {
-      "points": 113,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2376
+      "points": 114,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2249
     },
     "IR": {
       "points": 70,
@@ -4068,14 +4353,14 @@
       "latest_iv": 0.4092
     },
     "SAIA": {
-      "points": 70,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.4337
+      "points": 71,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.4513
     },
     "WERN": {
-      "points": 84,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.5575
+      "points": 85,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.5135
     },
     "GXO": {
       "points": 124,
@@ -4083,9 +4368,9 @@
       "latest_iv": 0.4006
     },
     "LHX": {
-      "points": 56,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.6385
+      "points": 57,
+      "latest_date": "2026-12-22",
+      "latest_iv": 1.1449
     },
     "PG": {
       "points": 71,
@@ -4093,39 +4378,39 @@
       "latest_iv": 0.6055
     },
     "KO": {
-      "points": 97,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.169
+      "points": 98,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.221
     },
     "PEP": {
-      "points": 59,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.4617
+      "points": 60,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2646
     },
     "PM": {
-      "points": 72,
-      "latest_date": "2026-12-21",
-      "latest_iv": 1.4321
+      "points": 73,
+      "latest_date": "2026-12-22",
+      "latest_iv": 1.1801
     },
     "SJM": {
-      "points": 92,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2524
+      "points": 93,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3014
     },
     "CHD": {
-      "points": 85,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.258
+      "points": 86,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2862
     },
     "EL": {
-      "points": 44,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.5034
+      "points": 45,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.4771
     },
     "WBA": {
-      "points": 33,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.232
+      "points": 34,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2325
     },
     "KR": {
       "points": 75,
@@ -4138,19 +4423,19 @@
       "latest_iv": 0.3309
     },
     "BJ": {
-      "points": 64,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2801
+      "points": 65,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2823
     },
     "SFM": {
-      "points": 58,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.6061
+      "points": 59,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.7707
     },
     "XOM": {
-      "points": 81,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.8247
+      "points": 82,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.8203
     },
     "PSX": {
       "points": 55,
@@ -4163,9 +4448,9 @@
       "latest_iv": 0.7405
     },
     "AR": {
-      "points": 48,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.9416
+      "points": 49,
+      "latest_date": "2026-12-22",
+      "latest_iv": 1.3287
     },
     "EQT": {
       "points": 59,
@@ -4178,24 +4463,24 @@
       "latest_iv": 0.33
     },
     "D": {
-      "points": 94,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.1785
+      "points": 95,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2251
     },
     "ES": {
-      "points": 46,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2271
+      "points": 47,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2373
     },
     "AES": {
-      "points": 105,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.587
+      "points": 106,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.4787
     },
     "AVA": {
-      "points": 112,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2303
+      "points": 113,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.4135
     },
     "AMT": {
       "points": 101,
@@ -4203,19 +4488,19 @@
       "latest_iv": 0.6133
     },
     "PLD": {
-      "points": 82,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2233
+      "points": 83,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2477
     },
     "PSA": {
-      "points": 118,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2758
+      "points": 119,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2295
     },
     "O": {
-      "points": 64,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.185
+      "points": 65,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.1699
     },
     "SPG": {
       "points": 91,
@@ -4223,19 +4508,19 @@
       "latest_iv": 0.2261
     },
     "WPC": {
-      "points": 87,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2621
+      "points": 88,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2309
     },
     "ELS": {
-      "points": 69,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2464
+      "points": 70,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.268
     },
     "MPW": {
-      "points": 78,
-      "latest_date": "2026-12-21",
-      "latest_iv": 1.5638
+      "points": 79,
+      "latest_date": "2026-12-22",
+      "latest_iv": 1.5954
     },
     "SHW": {
       "points": 81,
@@ -4243,9 +4528,9 @@
       "latest_iv": 0.2475
     },
     "ECL": {
-      "points": 60,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2035
+      "points": 61,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2743
     },
     "FCX": {
       "points": 61,
@@ -4253,39 +4538,39 @@
       "latest_iv": 1.2284
     },
     "STLD": {
-      "points": 68,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3733
+      "points": 69,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3546
     },
     "VMC": {
-      "points": 100,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3084
+      "points": 101,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.303
     },
     "MLM": {
-      "points": 126,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3376
+      "points": 127,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3293
     },
     "ALB": {
-      "points": 42,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.5964
+      "points": 43,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.8834
     },
     "EMN": {
-      "points": 87,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3055
+      "points": 88,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3526
     },
     "HUN": {
-      "points": 118,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.5429
+      "points": 119,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.4565
     },
     "PPG": {
-      "points": 56,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3295
+      "points": 57,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2715
     },
     "PKG": {
       "points": 98,
@@ -4293,29 +4578,29 @@
       "latest_iv": 0.2315
     },
     "CCK": {
-      "points": 81,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2574
+      "points": 82,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3133
     },
     "BALL": {
-      "points": 83,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2932
+      "points": 84,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2887
     },
     "AA": {
-      "points": 25,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.9158
+      "points": 26,
+      "latest_date": "2026-12-22",
+      "latest_iv": 1.1465
     },
     "HWM": {
-      "points": 53,
-      "latest_date": "2026-12-10",
-      "latest_iv": 0.559
+      "points": 54,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.9528
     },
     "MP": {
-      "points": 45,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.8045
+      "points": 46,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.9938
     },
     "GEF": {
       "points": 82,
@@ -4343,9 +4628,9 @@
       "latest_iv": 0.4241
     },
     "BSX": {
-      "points": 64,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2607
+      "points": 65,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3428
     },
     "ISRG": {
       "points": 31,
@@ -4353,14 +4638,14 @@
       "latest_iv": 0.8293
     },
     "MDT": {
-      "points": 57,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.4478
+      "points": 58,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.1254
     },
     "AFL": {
-      "points": 69,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.4844
+      "points": 70,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.1764
     },
     "NDAQ": {
       "points": 43,
@@ -4368,9 +4653,9 @@
       "latest_iv": 0.8329
     },
     "NKE": {
-      "points": 97,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.7165
+      "points": 98,
+      "latest_date": "2026-12-22",
+      "latest_iv": 1.2551
     },
     "ROST": {
       "points": 75,
@@ -4378,19 +4663,19 @@
       "latest_iv": 0.434
     },
     "NCLH": {
-      "points": 92,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.8783
+      "points": 93,
+      "latest_date": "2026-12-22",
+      "latest_iv": 2.2484
     },
     "ABNB": {
-      "points": 66,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.4857
+      "points": 67,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.5945
     },
     "META": {
-      "points": 5,
-      "latest_date": "2026-12-15",
-      "latest_iv": 0.8032
+      "points": 6,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.353
     },
     "GOOGL": {
       "points": 23,
@@ -4403,19 +4688,19 @@
       "latest_iv": 0.3472
     },
     "CMCSA": {
-      "points": 91,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.9523
+      "points": 92,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.5322
     },
     "T": {
-      "points": 60,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.1288
+      "points": 61,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.1079
     },
     "TTWO": {
-      "points": 49,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3949
+      "points": 50,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.4551
     },
     "ETN": {
       "points": 64,
@@ -4428,9 +4713,9 @@
       "latest_iv": 0.6652
     },
     "CTAS": {
-      "points": 66,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.4849
+      "points": 67,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.9109
     },
     "KMB": {
       "points": 54,
@@ -4438,14 +4723,14 @@
       "latest_iv": 0.454
     },
     "CAG": {
-      "points": 93,
-      "latest_date": "2026-12-21",
-      "latest_iv": 1.0714
+      "points": 94,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2233
     },
     "CVX": {
-      "points": 80,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.256
+      "points": 81,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2973
     },
     "COP": {
       "points": 63,
@@ -4453,9 +4738,9 @@
       "latest_iv": 1.1722
     },
     "EOG": {
-      "points": 83,
-      "latest_date": "2026-12-17",
-      "latest_iv": 0.8867
+      "points": 84,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.5462
     },
     "VLO": {
       "points": 61,
@@ -4468,9 +4753,9 @@
       "latest_iv": 0.8739
     },
     "LNG": {
-      "points": 70,
-      "latest_date": "2026-12-16",
-      "latest_iv": 0.591
+      "points": 71,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.5784
     },
     "DLR": {
       "points": 64,
@@ -4478,9 +4763,9 @@
       "latest_iv": 0.4394
     },
     "MOS": {
-      "points": 86,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.9336
+      "points": 87,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.6226
     },
     "CF": {
       "points": 55,
@@ -4508,9 +4793,9 @@
       "latest_iv": 0.0309
     },
     "CL": {
-      "points": 80,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2468
+      "points": 81,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.4825
     },
     "SLB": {
       "points": 59,
@@ -4518,9 +4803,9 @@
       "latest_iv": 0.5129
     },
     "DHR": {
-      "points": 63,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.257
+      "points": 64,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.6011
     },
     "GEHC": {
       "points": 65,
@@ -4533,9 +4818,9 @@
       "latest_iv": 0.6618
     },
     "TOL": {
-      "points": 96,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3102
+      "points": 97,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3193
     },
     "MMM": {
       "points": 54,
@@ -4543,9 +4828,9 @@
       "latest_iv": 1.3173
     },
     "COST": {
-      "points": 34,
-      "latest_date": "2026-10-22",
-      "latest_iv": 0.6593
+      "points": 35,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3782
     },
     "EBAY": {
       "points": 71,
@@ -4553,14 +4838,14 @@
       "latest_iv": 0.9209
     },
     "FOX": {
-      "points": 54,
-      "latest_date": "2026-10-30",
-      "latest_iv": 0.5998
+      "points": 55,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3646
     },
     "CSX": {
-      "points": 101,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2884
+      "points": 102,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2672
     },
     "WMT": {
       "points": 57,
@@ -4568,14 +4853,14 @@
       "latest_iv": 0.9666
     },
     "VRSN": {
-      "points": 83,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3375
+      "points": 84,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3453
     },
     "ABBV": {
-      "points": 54,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2306
+      "points": 55,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3554
     },
     "VRTX": {
       "points": 53,
@@ -4583,19 +4868,19 @@
       "latest_iv": 0.5408
     },
     "STT": {
-      "points": 118,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2731
+      "points": 119,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2939
     },
     "AMZN": {
-      "points": 32,
-      "latest_date": "2026-12-17",
-      "latest_iv": 0.4522
+      "points": 33,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.302
     },
     "MAR": {
-      "points": 45,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3103
+      "points": 46,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2454
     },
     "IRM": {
       "points": 44,
@@ -4608,24 +4893,24 @@
       "latest_iv": 0.5195
     },
     "LOW": {
-      "points": 71,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.762
+      "points": 72,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.8345
     },
     "TRNO": {
-      "points": 81,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2025
+      "points": 82,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2206
     },
     "RS": {
-      "points": 98,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2934
+      "points": 99,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2897
     },
     "LUMN": {
-      "points": 70,
-      "latest_date": "2026-12-21",
-      "latest_iv": 1.0192
+      "points": 71,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.8892
     },
     "DE": {
       "points": 62,
@@ -4633,9 +4918,9 @@
       "latest_iv": 0.4805
     },
     "EMR": {
-      "points": 75,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3379
+      "points": 76,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3568
     },
     "NEM": {
       "points": 24,
@@ -4643,9 +4928,9 @@
       "latest_iv": 0.587
     },
     "AAPL": {
-      "points": 48,
-      "latest_date": "2026-12-17",
-      "latest_iv": 0.3206
+      "points": 49,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2261
     },
     "GS": {
       "points": 52,
@@ -4653,9 +4938,9 @@
       "latest_iv": 0.6343
     },
     "NFLX": {
-      "points": 50,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.9142
+      "points": 51,
+      "latest_date": "2026-12-22",
+      "latest_iv": 1.0619
     },
     "CHTR": {
       "points": 27,
@@ -4663,9 +4948,9 @@
       "latest_iv": 1.7098
     },
     "NUE": {
-      "points": 91,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3499
+      "points": 92,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3486
     },
     "MS": {
       "points": 57,
@@ -4683,19 +4968,19 @@
       "latest_iv": 0.5854
     },
     "MCHP": {
-      "points": 33,
-      "latest_date": "2026-12-21",
-      "latest_iv": 1.5204
+      "points": 34,
+      "latest_date": "2026-12-22",
+      "latest_iv": 1.3139
     },
     "NOC": {
-      "points": 42,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.6031
+      "points": 43,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.6943
     },
     "TXN": {
-      "points": 43,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3984
+      "points": 44,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3922
     },
     "SNPS": {
       "points": 12,
@@ -4708,9 +4993,9 @@
       "latest_iv": 0.4023
     },
     "TMO": {
-      "points": 42,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.3551
+      "points": 43,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.4157
     },
     "CVS": {
       "points": 42,
@@ -4728,9 +5013,9 @@
       "latest_iv": 1.0238
     },
     "CNC": {
-      "points": 71,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.7979
+      "points": 72,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.5317
     },
     "QCOM": {
       "points": 20,
@@ -4758,19 +5043,19 @@
       "latest_iv": 0.9089
     },
     "LUV": {
-      "points": 53,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.5029
+      "points": 54,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.3519
     },
     "LLY": {
-      "points": 59,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.209
+      "points": 60,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.6708
     },
     "MCK": {
-      "points": 51,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.2802
+      "points": 52,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2543
     },
     "TSLA": {
       "points": 5,
@@ -4783,14 +5068,14 @@
       "latest_iv": 0.8742
     },
     "SM": {
-      "points": 64,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.6321
+      "points": 65,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.6646
     },
     "FTNT": {
-      "points": 50,
-      "latest_date": "2026-12-17",
-      "latest_iv": 0.8908
+      "points": 51,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.7053
     },
     "CRWD": {
       "points": 51,
@@ -4798,9 +5083,9 @@
       "latest_iv": 0.8059
     },
     "HUM": {
-      "points": 57,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.4005
+      "points": 58,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.4501
     },
     "AMD": {
       "points": 16,
@@ -4843,14 +5128,14 @@
       "latest_iv": 0.0279
     },
     "BLK": {
-      "points": 20,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.252
+      "points": 21,
+      "latest_date": "2026-12-22",
+      "latest_iv": 0.2565
     },
     "ANSS": {
-      "points": 17,
-      "latest_date": "2026-12-21",
-      "latest_iv": 0.8704
+      "points": 18,
+      "latest_date": "2026-12-22",
+      "latest_iv": 1.8635
     }
   }
 }
